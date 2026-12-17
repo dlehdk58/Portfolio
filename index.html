@@ -52,11 +52,11 @@ html{scroll-padding-top:88px}
 .pcov .meta{color:#475467}
 .pcov .meta b{color:var(--navy)}
 .pcov .pg{color:#667085}
-.pcov .ceb{font-size:19px;font-weight:800;letter-spacing:.1em;color:var(--blue-ink)}
-.pcov .ttl{margin:18px 0 0;font-size:128px;line-height:1;font-weight:800;letter-spacing:-.04em;background:linear-gradient(100deg,#1E3F86 0%,#2A5BC2 25%,#3B7BEF 60%,#5E9EFF 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
+.pcov .ceb{font-size:19px;font-weight:800;letter-spacing:.1em;color:var(--acc,var(--blue-ink))}
+.pcov .ttl{margin:18px 0 0;font-size:128px;line-height:1;font-weight:800;letter-spacing:-.04em;background:linear-gradient(100deg,var(--t1,#1E3F86) 0%,var(--t2,#2A5BC2) 25%,var(--t3,#3B7BEF) 60%,var(--t4,#5E9EFF) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
 .pcov .sub{margin:28px 0 0;font-size:33px;line-height:1.45;font-weight:700;letter-spacing:-.015em;color:var(--navy)}
 .pcov dl{margin:44px 0 0;display:grid;grid-template-columns:130px 1fr;row-gap:14px;font-size:22px;line-height:1.5}
-.pcov dt{font-weight:800;font-size:17px;letter-spacing:.08em;padding-top:3px;color:var(--blue-ink)}
+.pcov dt{font-weight:800;font-size:17px;letter-spacing:.08em;padding-top:3px;color:var(--acc,var(--blue-ink))}
 .pcov dd{margin:0;color:var(--text)}
 .glass-c{background:linear-gradient(150deg,rgba(255,255,255,.78),rgba(255,255,255,.48));-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);border:1px solid rgba(255,255,255,.9);box-shadow:inset 0 1px 0 #fff,0 24px 48px rgba(36,64,128,.16),0 4px 10px rgba(36,64,128,.06);border-radius:16px;color:var(--text)}
 .tile{position:absolute;width:236px;height:236px;border-radius:56px;background:linear-gradient(150deg,rgba(255,255,255,.82) 0%,rgba(255,255,255,.34) 100%);border:1px solid rgba(255,255,255,.85);box-shadow:inset 0 2px 0 rgba(255,255,255,.95),0 30px 60px rgba(36,64,128,.13),0 6px 14px rgba(36,64,128,.05)}
@@ -69,7 +69,7 @@ html{scroll-padding-top:88px}
 .st.ok{background:var(--blue-tint);color:var(--blue-ink)}
 .st.no{background:#F1F3F6;color:var(--text-2)}
 .st.part{background:#FFF4E5;color:#B45309}
-@media print{.glass-c,.pane{background:rgba(255,255,255,.95);-webkit-backdrop-filter:none;backdrop-filter:none}.pcov .ttl{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#2F65D6}}
+@media print{.glass-c,.pane{background:rgba(255,255,255,.95);-webkit-backdrop-filter:none;backdrop-filter:none}.pcov .ttl{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--acc,#2F65D6)}}
 
 @media print{
   @page{size:1920px 1080px;margin:0}
@@ -169,7 +169,7 @@ html{scroll-padding-top:88px}
 </div></section>
 
 <!-- KOLON COVER -->
-<section class="frame" id="kolon" aria-label="코오롱 프로젝트 표지"><div class="slide pcov" style="background:linear-gradient(160deg,#F4F7FF 0%,#DCE8FF 45%,#BBD1FF 100%)">
+<section class="frame" id="kolon" aria-label="코오롱 프로젝트 표지"><div class="slide pcov" style="--acc:#2F65D6;--t1:#1E3F86;--t2:#2A5BC2;--t3:#3B7BEF;--t4:#5E9EFF;background:linear-gradient(160deg,#F4F7FF 0%,#DCE8FF 45%,#BBD1FF 100%)">
   <svg aria-hidden="true" viewBox="0 0 1920 1080" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:1920px;height:1080px">
     <defs>
       <linearGradient id="wa-kolon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".6" stop-color="#DCE8FF" stop-opacity=".9"/><stop offset="1" stop-color="#9FBEFA" stop-opacity="1"/></linearGradient>
@@ -367,12 +367,12 @@ html{scroll-padding-top:88px}
 
 
 <!-- ===================== CASE 02 JOBFOLIO ===================== -->
-<section class="frame" id="jobfolio" aria-label="Jobfolio 표지"><div class="slide pcov" style="background:linear-gradient(160deg,#F4F7FF 0%,#E0E8FB 45%,#BFCFF3 100%)">
+<section class="frame" id="jobfolio" aria-label="Jobfolio 표지"><div class="slide pcov" style="--acc:#0E8463;--t1:#0A5A44;--t2:#0E7A5B;--t3:#14A077;--t4:#2EC493;background:linear-gradient(160deg,#F2FBF7 0%,#D3F3E6 45%,#A8E4CC 100%)">
   <svg aria-hidden="true" viewBox="0 0 1920 1080" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:1920px;height:1080px">
     <defs>
-      <linearGradient id="wa-jobfolio" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".6" stop-color="#E0E8FB" stop-opacity=".9"/><stop offset="1" stop-color="#A3B9EC" stop-opacity="1"/></linearGradient>
-      <linearGradient id="wb-jobfolio" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A3B9EC" stop-opacity=".75"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85"/><stop offset="1" stop-color="#E0E8FB" stop-opacity=".7"/></linearGradient>
-      <linearGradient id="wc-jobfolio" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#E0E8FB" stop-opacity=".2"/></linearGradient>
+      <linearGradient id="wa-jobfolio" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".6" stop-color="#D3F3E6" stop-opacity=".9"/><stop offset="1" stop-color="#7FD4B4" stop-opacity="1"/></linearGradient>
+      <linearGradient id="wb-jobfolio" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7FD4B4" stop-opacity=".75"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85"/><stop offset="1" stop-color="#D3F3E6" stop-opacity=".7"/></linearGradient>
+      <linearGradient id="wc-jobfolio" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#D3F3E6" stop-opacity=".2"/></linearGradient>
       <filter id="wf-jobfolio" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="10"/></filter>
       <filter id="wg-jobfolio" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.5"/></filter>
     </defs>
@@ -567,12 +567,12 @@ html{scroll-padding-top:88px}
 </div></section>
 
 <!-- ===================== CASE 03 CONTEST ===================== -->
-<section class="frame" id="contest" aria-label="공모전 표지"><div class="slide pcov" style="background:linear-gradient(160deg,#F4F7FF 0%,#E4EEF8 45%,#C6D9EF 100%)">
+<section class="frame" id="contest" aria-label="공모전 표지"><div class="slide pcov" style="--acc:#C15F10;--t1:#7E3805;--t2:#A84D0A;--t3:#D96C14;--t4:#F59236;background:linear-gradient(160deg,#FFF8F1 0%,#FFE7CF 45%,#FFCF9F 100%)">
   <svg aria-hidden="true" viewBox="0 0 1920 1080" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:1920px;height:1080px">
     <defs>
-      <linearGradient id="wa-contest" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".6" stop-color="#E4EEF8" stop-opacity=".9"/><stop offset="1" stop-color="#A9C4E6" stop-opacity="1"/></linearGradient>
-      <linearGradient id="wb-contest" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A9C4E6" stop-opacity=".75"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85"/><stop offset="1" stop-color="#E4EEF8" stop-opacity=".7"/></linearGradient>
-      <linearGradient id="wc-contest" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#E4EEF8" stop-opacity=".2"/></linearGradient>
+      <linearGradient id="wa-contest" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".6" stop-color="#FFE7CF" stop-opacity=".9"/><stop offset="1" stop-color="#FFB476" stop-opacity="1"/></linearGradient>
+      <linearGradient id="wb-contest" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFB476" stop-opacity=".75"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85"/><stop offset="1" stop-color="#FFE7CF" stop-opacity=".7"/></linearGradient>
+      <linearGradient id="wc-contest" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#FFE7CF" stop-opacity=".2"/></linearGradient>
       <filter id="wf-contest" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="10"/></filter>
       <filter id="wg-contest" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.5"/></filter>
     </defs>
@@ -796,12 +796,12 @@ html{scroll-padding-top:88px}
 </div></section>
 
 <!-- ===================== 04 WORK AUTOMATION ===================== -->
-<section class="frame" id="work" aria-label="현업 AI 업무 자동화 표지"><div class="slide pcov" style="background:linear-gradient(160deg,#F4F7FF 0%,#DFF1FC 45%,#BCDDF3 100%)">
+<section class="frame" id="work" aria-label="현업 AI 업무 자동화 표지"><div class="slide pcov" style="--acc:#C2344E;--t1:#841B31;--t2:#A82640;--t3:#D63E5B;--t4:#F2667F;background:linear-gradient(160deg,#FFF5F7 0%,#FFE0E6 45%,#FFBFCB 100%)">
   <svg aria-hidden="true" viewBox="0 0 1920 1080" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:1920px;height:1080px">
     <defs>
-      <linearGradient id="wa-work" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".6" stop-color="#DFF1FC" stop-opacity=".9"/><stop offset="1" stop-color="#9CCBEC" stop-opacity="1"/></linearGradient>
-      <linearGradient id="wb-work" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9CCBEC" stop-opacity=".75"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85"/><stop offset="1" stop-color="#DFF1FC" stop-opacity=".7"/></linearGradient>
-      <linearGradient id="wc-work" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#DFF1FC" stop-opacity=".2"/></linearGradient>
+      <linearGradient id="wa-work" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".6" stop-color="#FFE0E6" stop-opacity=".9"/><stop offset="1" stop-color="#FF9AAE" stop-opacity="1"/></linearGradient>
+      <linearGradient id="wb-work" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF9AAE" stop-opacity=".75"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85"/><stop offset="1" stop-color="#FFE0E6" stop-opacity=".7"/></linearGradient>
+      <linearGradient id="wc-work" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#FFE0E6" stop-opacity=".2"/></linearGradient>
       <filter id="wf-work" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="10"/></filter>
       <filter id="wg-work" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.5"/></filter>
     </defs>
