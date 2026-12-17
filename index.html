@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이도아 — AI 서비스 PM 포트폴리오</title>
+<meta name="claude:search" content="AI 서비스 PM 이도아의 웹 포트폴리오입니다. 표지, 이력, 목차와 중고차 상담 AI Agent 프로젝트의 문제·의사결정·솔루션·결과를 16:9 장표로 보여주고 PDF로 내려받을 수 있습니다. 밝은 회청색 바탕, 흰 불투명 카드, 반투명 유리 질감의 상단 메뉴와 단계 표시를 쓴 16:9 가로형 슬라이드입니다.">
+<style>
+@font-face{font-family:'Wanted Sans';src:url('fonts/WantedSans-Regular.woff2') format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'Wanted Sans';src:url('fonts/WantedSans-SemiBold.woff2') format('woff2');font-weight:600;font-display:block}
+@font-face{font-family:'Wanted Sans';src:url('fonts/WantedSans-Bold.woff2') format('woff2');font-weight:700;font-display:block}
+@font-face{font-family:'Wanted Sans';src:url('fonts/WantedSans-ExtraBold.woff2') format('woff2');font-weight:800;font-display:block}
+:root{--blue:#4C8DFF;--blue-ink:#2F6FE0;--blue-tint:#EAF1FF;--navy:#172B4D;--bg:#F5F7FA;--surface:#fff;--text:#1D1D1F;--text-2:#667085;--border:#E5E9F0;
+--glass-bg:rgba(255,255,255,.62);--glass-blur:blur(20px) saturate(150%);--shadow-glass:0 8px 24px rgba(23,43,77,.10),0 1px 2px rgba(23,43,77,.06);--s:1}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:'Wanted Sans',sans-serif;color:var(--text);background:#E4E8EE;word-break:keep-all;letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+.glass{background:var(--glass-bg);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);border:1px solid rgba(255,255,255,.7);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),var(--shadow-glass)}
+.nav{position:sticky;top:14px;z-index:10;margin:14px auto 0;width:min(960px,calc(100% - 32px));height:56px;border-radius:980px;display:flex;align-items:center;justify-content:space-between;padding:0 8px 0 24px}
+.nav b{font-size:15px;font-weight:700}
+.nav nav{display:flex;gap:4px;align-items:center}
+.nav a{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:980px;font-size:15px;color:var(--text);text-decoration:none}
+.nav a:hover{background:rgba(23,43,77,.06)}
+.nav a.cta{background:var(--blue);color:#fff;font-weight:600}
+@media (max-width:900px){.nav{padding:0 6px 0 18px}.nav b{white-space:nowrap}.nav nav a:not(.cta){display:none}}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.deck{display:flex;flex-direction:column;align-items:center;gap:28px;padding:28px 16px 64px}
+.frame{width:calc(1920px*var(--s));height:calc(1080px*var(--s));overflow:hidden;scroll-margin-top:88px}
+html{scroll-padding-top:88px}
+.slide{width:1920px;height:1080px;position:relative;overflow:hidden;background:var(--bg);transform:scale(var(--s));transform-origin:top left}
+.glow{position:absolute;border-radius:50%;pointer-events:none}
+.eb{font-size:18px;font-weight:800;letter-spacing:.08em;color:var(--blue-ink)}
+.h1{margin:16px 0 0;font-size:44px;line-height:1.3;font-weight:700}
+.lead{margin:16px 0 0;font-size:25px;line-height:1.5;font-weight:700;color:#475467}
+.card{background:linear-gradient(160deg,#FFFFFF 0%,#FBFCFE 55%,#F3F6FB 100%);border:1px solid rgba(229,233,240,.9);border-radius:12px;box-shadow:0 12px 32px rgba(23,43,77,.07),0 2px 6px rgba(23,43,77,.04)}
+.box-navy{background:linear-gradient(140deg,#24467A 0%,#1B3360 45%,#152847 100%)!important;box-shadow:0 16px 36px rgba(23,43,77,.22),0 2px 6px rgba(23,43,77,.10)}
+.box-blue{background:linear-gradient(140deg,#6FA3FF 0%,#4C8DFF 50%,#3B78EC 100%)!important;box-shadow:0 16px 36px rgba(76,141,255,.28),0 2px 6px rgba(23,43,77,.08)}
+.box-deep{background:linear-gradient(140deg,#4A86F0 0%,#2F6FE0 55%,#2459C4 100%)!important;box-shadow:0 16px 36px rgba(47,111,224,.26),0 2px 6px rgba(23,43,77,.08)}
+.cap{font-size:14px;line-height:1.5;color:var(--text-2)}
+.btn{display:inline-flex;align-items:center;height:48px;padding:0 24px;border-radius:980px;font-size:17px;font-weight:600;text-decoration:none}
+.meta{position:absolute;left:120px;right:120px;top:40px;display:flex;justify-content:space-between;font-size:20px;color:var(--text-2)}
+.meta b{color:var(--text);font-weight:700;margin-right:10px;letter-spacing:.06em;font-size:18px}
+.pg{position:absolute;right:120px;bottom:36px;font-size:14px;color:var(--text-2)}
+.steps{position:absolute;right:120px;top:32px;height:48px;border-radius:980px;display:flex;align-items:center;padding:4px;gap:2px}
+.steps span{height:40px;padding:0 18px;border-radius:980px;display:flex;align-items:center;font-size:15px;font-weight:600;color:var(--text-2)}
+.steps span.on{background:var(--navy);color:#fff}
+
+/* ---- v5 refinements ---- */
+.wm{position:absolute;right:72px;bottom:-70px;font-size:300px;line-height:1;font-weight:700;letter-spacing:-.045em;color:rgba(23,43,77,.035);pointer-events:none;white-space:nowrap}
+.orb{position:absolute;border-radius:50%;pointer-events:none;background:radial-gradient(circle at 38% 34%,rgba(170,200,255,.95) 0%,rgba(76,141,255,.75) 38%,rgba(76,141,255,.18) 62%,rgba(76,141,255,0) 72%)}
+.pcov{color:var(--text)}
+.pcov .meta{color:#475467}
+.pcov .meta b{color:var(--navy)}
+.pcov .pg{color:#667085}
+.pcov .ceb{font-size:19px;font-weight:800;letter-spacing:.1em;color:var(--blue-ink)}
+.pcov .ttl{margin:18px 0 0;font-size:128px;line-height:1;font-weight:800;letter-spacing:-.04em;background:linear-gradient(100deg,#5E9EFF 0%,#3B7BEF 40%,#2A5BC2 75%,#1E3F86 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
+.pcov .sub{margin:28px 0 0;font-size:33px;line-height:1.45;font-weight:700;letter-spacing:-.015em;color:var(--navy)}
+.pcov dl{margin:44px 0 0;display:grid;grid-template-columns:130px 1fr;row-gap:14px;font-size:22px;line-height:1.5}
+.pcov dt{font-weight:800;font-size:17px;letter-spacing:.08em;padding-top:3px;color:var(--blue-ink)}
+.pcov dd{margin:0;color:var(--text)}
+.glass-c{background:linear-gradient(150deg,rgba(255,255,255,.78),rgba(255,255,255,.48));-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);border:1px solid rgba(255,255,255,.9);box-shadow:inset 0 1px 0 #fff,0 24px 48px rgba(36,64,128,.16),0 4px 10px rgba(36,64,128,.06);border-radius:16px;color:var(--text)}
+.tile{position:absolute;width:236px;height:236px;border-radius:56px;background:linear-gradient(150deg,rgba(255,255,255,.82) 0%,rgba(255,255,255,.34) 100%);border:1px solid rgba(255,255,255,.85);box-shadow:inset 0 2px 0 rgba(255,255,255,.95),0 30px 60px rgba(36,64,128,.13),0 6px 14px rgba(36,64,128,.05)}
+.pane{position:absolute;border-radius:48px;background:linear-gradient(160deg,rgba(255,255,255,.7),rgba(255,255,255,.18));border:1px solid rgba(255,255,255,.8);box-shadow:inset 0 2px 0 rgba(255,255,255,.9),0 40px 80px rgba(36,64,128,.16);-webkit-backdrop-filter:blur(26px);backdrop-filter:blur(26px)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{height:40px;padding:0 18px;border-radius:980px;display:inline-flex;align-items:center;font-size:18px;font-weight:700;color:var(--navy);background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.95);box-shadow:0 6px 16px rgba(36,64,128,.08)}
+.bign{font-size:64px;line-height:1;font-weight:700;letter-spacing:-.03em}
+.shot{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--border)}
+.st{display:inline-flex;align-items:center;justify-content:center;height:32px;padding:0 14px;border-radius:980px;font-size:16px;font-weight:700}
+.st.ok{background:var(--blue-tint);color:var(--blue-ink)}
+.st.no{background:#F1F3F6;color:var(--text-2)}
+.st.part{background:#FFF4E5;color:#B45309}
+@media print{.glass-c,.pane{background:rgba(255,255,255,.72);-webkit-backdrop-filter:none;backdrop-filter:none}.pcov .ttl{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#2F65D6}}
+
+@media print{
+  @page{size:1920px 1080px;margin:0}
+  body{background:#fff}.nav{display:none}.deck{display:block;padding:0}
+  .frame{width:1920px;height:1080px;break-after:page}.frame:last-child{break-after:auto}.slide{transform:none}
+  .glass{background:rgba(255,255,255,.88);-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+</style>
+</head>
+<body>
+<header class="nav glass">
+  <b>이도아 · AI 서비스 PM</b>
+  <nav aria-label="포트폴리오 이동"><a href="#profile">이력</a><a href="#contents">목차</a><a href="#kolon">01</a><a href="#jobfolio">02</a><a href="#contest">03</a><a href="#work">04</a><a class="cta" id="pdf-btn" href="portfolio.pdf" download="이도아_AI서비스PM_포트폴리오.pdf">PDF 다운로드</a></nav>
+</header>
+<main class="deck">
+
+<!-- 01 COVER -->
+<section class="frame" aria-label="표지"><div class="slide">
+  <div class="glow" style="left:-300px;top:-320px;width:1000px;height:1000px;background:radial-gradient(closest-side,rgba(76,141,255,.20),rgba(76,141,255,0))"></div>
+  <div class="glow" style="right:-360px;bottom:-420px;width:1100px;height:1100px;background:radial-gradient(closest-side,rgba(76,141,255,.16),rgba(76,141,255,0))"></div>
+  <div class="meta"><span><b>TYPE</b>Portfolio</span><span><b>ROLE</b>AI 서비스 PM</span><span><b>CONTACT</b>yidoa58@gmail.com</span></div>
+  <div class="orb" style="left:600px;top:60px;width:720px;height:720px;opacity:.2"></div>
+  <div style="position:absolute;left:0;right:0;top:210px;text-align:center">
+    <div class="eb">AI SERVICE PM PORTFOLIO</div>
+    <h1 style="position:relative;margin:24px 0 0;font-size:84px;line-height:1.15;font-weight:700;letter-spacing:-.035em">AI 서비스 기획 PM<br>이도아</h1>
+    <p class="lead" style="margin-top:28px">AI 상담 에이전트와 취업 준비 관리 서비스를 기획했습니다.<br>문제 정의, PRD, 프롬프트 설계, 사용자 평가 설계를 맡았습니다.</p>
+    <div style="margin-top:36px;display:flex;gap:12px;justify-content:center">
+      <a class="btn" href="mailto:yidoa58@gmail.com" style="background:var(--blue);color:#fff">yidoa58@gmail.com</a>
+      <a class="btn" href="https://github.com/dlehdk58" style="border:1px solid var(--border);background:#fff;color:var(--text)">github.com/dlehdk58</a>
+    </div>
+  </div>
+  <div style="position:absolute;left:240px;right:240px;bottom:88px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
+    <div class="card" style="padding:28px 32px"><div class="eb" style="font-size:16px">CASE 01 · 25.10 – 26.01</div><div style="margin-top:10px;font-size:22px;font-weight:700">멀티모달 중고차 상담 AI Agent</div><div class="cap" style="margin-top:6px;font-size:15px">코오롱모빌리티그룹 산학 프로젝트 · PM</div></div>
+    <div class="card" style="padding:28px 32px"><div class="eb" style="font-size:16px">CASE 02 · 26.12</div><div style="margin-top:10px;font-size:22px;font-weight:700">Jobfolio</div><div class="cap" style="margin-top:6px;font-size:15px">취업 준비 관리 웹 서비스 · 1인</div></div>
+    <div class="card" style="padding:28px 32px"><div class="eb" style="font-size:16px">CASE 03 · 26.04 – 05</div><div style="margin-top:10px;font-size:22px;font-weight:700">외식업 AI 컨설팅 Agent 기획</div><div class="cap" style="margin-top:6px;font-size:15px">2026 정부 모두의 창업 공모전 · 기획 프로젝트</div></div>
+  </div>
+</div></section>
+
+<!-- 02 PROFILE -->
+<section class="frame" id="profile" aria-label="이력"><div class="slide">
+  <style>
+    .pc{padding:32px 32px 28px}
+    .pc .eb{font-size:14px}
+    .it{margin-top:22px}.it em{font-style:normal;font-size:15px;color:var(--text-2)}
+    .it b{display:block;margin-top:2px;font-size:20px;font-weight:700;line-height:1.4}
+    .it span{display:block;margin-top:6px;font-size:17px;line-height:1.6;color:var(--text-2)}
+  </style>
+  <div style="position:absolute;left:120px;top:88px;width:1680px">
+    <div class="eb">PROFILE</div>
+    <h2 class="h1" style="font-size:48px">사용자 문제를 정의하고, AI 기술로 실행 가능한 서비스로 만듭니다.</h2>
+    <p class="lead">AI 챗봇·에이전트 프로젝트에서 문제 정의, PRD 작성, 프롬프트 설계, 사용자 평가 설계를 맡았습니다. 식품유통공학을 전공하고 서울대 빅데이터 AI 과정과 두 회사의 AI 업무 자동화를 거쳤습니다.</p>
+  </div>
+  <div style="position:absolute;left:120px;right:120px;top:330px;height:520px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px">
+    <div class="card pc"><div class="eb">EXPERIENCE</div>
+      <div class="it"><em>2026.06 – 08</em><b>토스 인슈어런스</b><span>Gemini로 경제뉴스 큐레이션 리포트 작성 자동화, 금융 컨설팅, 세일즈</span></div>
+      <div class="it"><em>2026.05 – 06</em><b>씨드플랜트</b><span>AI Agent로 콘텐츠 원고 초안 작성 자동화, SNS 광고 성과 분석과 국가별 예산 배분</span></div></div>
+    <div class="card pc"><div class="eb">PROJECTS</div>
+      <div class="it"><em>2025.10 – 2026.01 · PM</em><b>멀티모달 중고차 상담 AI Agent</b><span>코오롱모빌리티그룹 산학 프로젝트</span></div>
+      <div class="it"><em>2026.12 · 1인</em><b>Jobfolio</b><span>취업 준비 관리 웹 서비스</span></div>
+      <div class="it"><em>2026.04 – 05 · 2인 팀</em><b>외식업 AI 컨설팅 Agent 기획</b><span>2026 정부 모두의 창업 공모전 · 기획 프로젝트</span></div></div>
+    <div class="card pc"><div class="eb">EDUCATION</div>
+      <div class="it"><em>2025.06 – 2026.01</em><b>서울대 빅데이터 AI 핀테크 고급전문가 과정</b><span>데이터 분석 · AI 실습 4개월, 기업 연계 프로젝트 3개월</span></div>
+      <div class="it"><em>2021.03 – 2026.02</em><b>건국대 식품유통공학과</b><span>졸업논문 설문 525건 SPSS 분석, KCI 등재 제1저자</span></div></div>
+    <div class="card pc"><div class="eb">AWARDS</div>
+      <div class="it"><em>2026.01</em><b>캡스톤 최종 발표 우수발표상</b><span>코오롱모빌리티그룹 산학 프로젝트</span></div>
+      <div class="it"><em>2026.05</em><b>한국농촌계획학회 논문상</b></div>
+      <div class="it"><em>2026.01 – 02</em><b>우유자조금 용역연구 경쟁 PT 수주</b><span>선행연구 비교, 제안 발표자료 제작</span></div></div>
+  </div>
+  <div class="card" style="position:absolute;left:120px;right:120px;top:872px;padding:28px 36px;display:grid;grid-template-columns:140px repeat(3,minmax(0,1fr));gap:32px;align-items:center">
+    <div class="eb" style="font-size:17px">SKILLS</div>
+    <div><b style="font-size:24px;font-weight:700">기획</b><span style="display:block;margin-top:6px;font-size:20px;line-height:1.5;color:var(--text-2)">PRD, 요구사항 정의, Use Case, 지표 설계</span></div>
+    <div><b style="font-size:24px;font-weight:700">AI</b><span style="display:block;margin-top:6px;font-size:20px;line-height:1.5;color:var(--text-2)">RAG, 프롬프트 설계, Claude Code, Git</span></div>
+    <div><b style="font-size:24px;font-weight:700">도구</b><span style="display:block;margin-top:6px;font-size:20px;line-height:1.5;color:var(--text-2)">Notion, Figma, Slack, Excel</span></div>
+  </div>
+  <div class="pg">02</div>
+</div></section>
+
+<!-- 03 CONTENTS -->
+<section class="frame" id="contents" aria-label="목차"><div class="slide">
+  <style>
+    .ct{display:grid;grid-template-columns:120px 1fr 520px 240px;align-items:center;gap:32px;padding:30px 0;border-top:1px solid var(--border)}
+    .ct .n{font-size:44px;font-weight:700;color:var(--blue)}
+    .ct .n.sub{color:#B0B8C6}
+    .ct b{display:block;font-size:30px;font-weight:700}
+    .ct span.d{display:block;margin-top:6px;font-size:18px;color:var(--text-2)}
+    .ct .tg{font-size:17px;line-height:1.6;color:var(--text-2)}
+    .ct .r{text-align:right;font-size:18px;color:var(--text-2)}
+  </style>
+  <div style="position:absolute;left:120px;top:88px"><div class="eb">CONTENTS</div><h2 class="h1" style="font-size:56px">목차</h2><p class="lead">대표 프로젝트 3개와 현업 AI 업무 자동화 경험을 정리했습니다.</p></div>
+  <div class="card" style="position:absolute;left:120px;right:120px;top:350px;padding:8px 48px">
+    <div class="ct" style="border-top:0"><span class="n">01</span><span><b>멀티모달 중고차 상담 AI Agent</b><span class="d">코오롱모빌리티그룹 X 서울대 KDT 산학 프로젝트</span></span><span class="tg">문제 정의 · 프롬프트 설계 · 사용자 평가 설계</span><span class="r">PM · 25.10 – 26.01</span></div>
+    <div class="ct"><span class="n">02</span><span><b>Jobfolio</b><span class="d">채용공고 · 지원 문서 통합 관리 웹 서비스</span></span><span class="tg">PRD · LLM · 결제 연동 · Claude Code</span><span class="r">1인 · 26.12</span></div>
+    <div class="ct"><span class="n">03</span><span><b>외식업 AI 컨설팅 Agent 기획</b><span class="d">2026 정부 모두의 창업 공모전 · 기획 프로젝트</span></span><span class="tg">데스크 리서치 · 경쟁 서비스 분석</span><span class="r">2인 팀 · 26.04 – 05</span></div>
+    <div class="ct"><span class="n sub">04</span><span><b>현업 AI 업무 자동화</b><span class="d">씨드플랜트 · 토스 인슈어런스</span></span><span class="tg">AI Agent · 업무 프로세스 개선</span><span class="r">26.05 – 08</span></div>
+  </div>
+  <div class="pg">03</div>
+</div></section>
+
+<!-- KOLON COVER -->
+<section class="frame" id="kolon" aria-label="코오롱 프로젝트 표지"><div class="slide pcov" style="background:linear-gradient(160deg,#F4F7FF 0%,#DCE8FF 45%,#BBD1FF 100%)">
+  <svg aria-hidden="true" viewBox="0 0 1920 1080" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:1920px;height:1080px">
+    <defs>
+      <linearGradient id="wa-kolon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".6" stop-color="#DCE8FF" stop-opacity=".9"/><stop offset="1" stop-color="#9FBEFA" stop-opacity="1"/></linearGradient>
+      <linearGradient id="wb-kolon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9FBEFA" stop-opacity=".75"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85"/><stop offset="1" stop-color="#DCE8FF" stop-opacity=".7"/></linearGradient>
+      <linearGradient id="wc-kolon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#DCE8FF" stop-opacity=".2"/></linearGradient>
+      <filter id="wf-kolon" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="10"/></filter>
+      <filter id="wg-kolon" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    </defs>
+    <path d="M760 0 C 1040 230, 1420 300, 1920 110 L1920 0 Z" fill="url(#wc-kolon)" filter="url(#wf-kolon)"/>
+    <path d="M0 560 C 460 420, 860 820, 1920 460 L1920 1080 L0 1080 Z" fill="url(#wa-kolon)" filter="url(#wf-kolon)"/>
+    <path d="M0 760 C 560 600, 1060 1010, 1920 700 L1920 1080 L0 1080 Z" fill="url(#wb-kolon)" filter="url(#wf-kolon)"/>
+    <path d="M-40 548 C 440 400, 860 806, 1960 446" fill="none" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="3" filter="url(#wg-kolon)"/>
+    <path d="M-40 752 C 560 590, 1060 1000, 1960 690" fill="none" stroke="#FFFFFF" stroke-opacity=".75" stroke-width="2" filter="url(#wg-kolon)"/>
+  </svg>
+  <div class="meta"><span><b>TYPE</b>Team Project · 기획 1, 개발 4, 평가 1</span><span><b>PERIOD</b>25.10 – 26.01</span><span><b>ROLE</b>PM · 기획 단독 담당</span><span><b>CLIENT</b>코오롱모빌리티그룹 X 서울대 KDT</span></div>
+  <div style="position:absolute;left:120px;top:190px;width:820px">
+    <div class="ceb">CASE 01 · AI SERVICE PLANNING</div>
+    <h2 class="ttl" style="font-size:64px;line-height:1.2;letter-spacing:-.025em">중고차 구매 상담 AI 챗봇<br>서비스 구축 프로젝트</h2>
+    <p style="margin:18px 0 0;font-size:35px;font-weight:600;color:#475467">코오롱모빌리티그룹</p>
+    <p class="sub">딜러의 반복 1차 상담을 먼저 맡는<br>멀티모달 중고차 상담 AI Agent</p>
+    <dl>
+      <dt>ROLE</dt><dd>문제 정의 · PRD, 서비스 시스템 · 프롬프트 설계,<br>외부 데이터 수집 · RAG 구현, 사용자 평가 설계 (기획 70 / 개발 30)</dd>
+      <dt>AWARD</dt><dd>최종 발표 우수발표상 (2026.01.22)</dd>
+    </dl>
+    <div class="tags" style="margin-top:36px"><span>문제 재정의</span><span>멀티에이전트 설계</span><span>프롬프트 엔지니어링</span><span>RAG</span><span>사용자 평가 설계</span></div>
+  </div>
+  <img src="img/imac_kmsa.png" alt="iMac 화면 속 K-MSA 시연 화면: 3D 차량 뷰어와 AI 상담 대화" style="position:absolute;left:1010px;top:250px;width:800px;height:auto">
+  <div class="glass-c" style="position:absolute;left:940px;top:736px;width:380px;padding:24px 28px">
+    <div style="font-size:17px;font-weight:700;letter-spacing:.08em;color:#475467">핵심 성과</div>
+    <div style="margin-top:6px;font-size:20px;font-weight:600">딜러 1차 상담 시간</div>
+    <div style="margin-top:2px;font-size:51px;line-height:1.1;font-weight:700">30분 → 10분</div>
+    <div style="margin-top:10px;font-size:16px;line-height:1.5;color:#475467">30분: 딜러 인터뷰 구두 확인 · 10분: 사용자 테스트(n=6) 세션 평균</div>
+  </div>
+  <div class="pg">04</div>
+</div></section>
+
+<!-- 05 KOLON PROBLEM -->
+<section class="frame" aria-label="코오롱 문제 정의"><div class="slide">
+  <style>
+    .rc{padding:32px}
+    .rc h3{margin:0;font-size:20px;font-weight:700;line-height:1.4}
+    .bar{height:10px;border-radius:5px;background:var(--blue-tint);overflow:hidden}.bar i{display:block;height:100%;background:var(--blue)}
+    .alt{display:grid;grid-template-columns:200px 1fr 120px;gap:16px;padding:14px 0;font-size:20px;line-height:1.5;border-top:1px solid var(--border)}
+    .alt b{font-weight:700;font-size:21px}.alt span{color:var(--text-2);font-weight:400}.alt em{font-style:normal;font-weight:700;color:var(--blue-ink);text-align:right}
+    .pr{display:grid;grid-template-columns:52px 1fr;align-items:start;padding:18px 0;border-top:1px solid rgba(255,255,255,.16);font-size:23px;line-height:1.45;font-weight:700;color:#fff}
+    .pr i{font-style:normal;font-size:23px;font-weight:800;color:#9DBEFF}
+  </style>
+  <div class="glow" style="right:-260px;top:-300px;width:800px;height:800px;background:radial-gradient(closest-side,rgba(76,141,255,.14),rgba(76,141,255,0))"></div>
+  <div class="steps glass" aria-label="장표 단계"><span class="on">Problem</span><span>Decision</span><span>Solution</span><span>Result</span></div>
+  <div style="position:absolute;left:120px;top:88px;width:1680px">
+    <div class="eb">CASE 01 · PROBLEM</div>
+    <h2 class="h1">딜러 인터뷰와 기존 서비스 분석을 바탕으로,<br>온라인에서 1차 상담을 대신할 기능이 없다는 점을 문제로 정의했습니다.</h2>
+    <p class="lead">문제정의 기획서를 4개 버전(11.27 · 12.19 · 12.29 개정)까지 고쳐 쓰며 범위를 고객의 매물 탐색 단계로 좁혔습니다.</p>
+  </div>
+  <div style="position:absolute;left:120px;top:400px;width:1040px;display:grid;grid-template-columns:1fr 1fr;gap:24px">
+    <div class="card rc"><h3>딜러 1차 상담 1회 소요 시간</h3><div class="cap">딜러 인터뷰 (구두 확인)</div>
+      <div style="margin-top:28px;font-size:64px;line-height:1;font-weight:700;color:var(--blue)">약 30분</div>
+      <p style="margin:18px 0 0;font-size:18px;line-height:1.6;color:var(--text-2)">고객마다 같은 차량 기본 정보를 반복해서 설명합니다.</p></div>
+    <div class="card rc"><h3>비대면 거래 시 고객의 최대 우려</h3><div class="cap">리본카 세일즈 매니저 45명 설문 (2025.07)</div>
+      <div style="margin-top:30px;display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:19px;font-weight:600">차량 실물 확인</span><span style="font-size:40px;font-weight:700;color:var(--blue)">68.9%</span></div>
+      <div class="bar" style="margin-top:12px"><i style="width:68.9%"></i></div>
+      <p style="margin:18px 0 0;font-size:18px;line-height:1.6;color:var(--text-2)">세일즈 매니저들이 우려 1순위로 꼽았습니다.</p></div>
+    <div class="card rc" style="grid-column:1/3"><h3>기존 경쟁사 서비스 분석</h3>
+      <div style="margin-top:14px">
+        <div class="alt"><b>3D 뷰어</b><span>차량 외관은 보여주지만 옵션과 상태에 대한 설명이 없음</span><em>헤이딜러</em></div>
+        <div class="alt"><b>라이브 커머스</b><span>차량 1대 소개에 평균 30분이 걸리고, 방송 시간과 진행 인력에 제약이 있음</span><em>리본카</em></div>
+        <div class="alt"><b>FAQ · 필터형 챗봇</b><span>필터 기반 추천과 정해진 FAQ 응답 위주로 동작함</span><em>SK엔카</em></div>
+      </div></div>
+  </div>
+  <div class="box-navy" style="position:absolute;left:1208px;right:120px;top:400px;bottom:96px;padding:32px 32px 28px;border-radius:12px;background:var(--navy);display:flex;flex-direction:column">
+    <div class="eb" style="font-size:21px;color:#9DBEFF">DEFINED PROBLEM</div>
+    <div style="margin-top:8px">
+      <div class="pr" style="border-top:0"><i>01</i><span>온라인 플랫폼은 검색과 필터만 제공하고, 고객 조건에 맞춘 상담이 없다</span></div>
+      <div class="pr"><i>02</i><span>기존 챗봇은 텍스트로만 답해 차량 상태를 함께 보여주지 못한다</span></div>
+      <div class="pr"><i>03</i><span>딜러는 1차 상담마다 같은 차량 정보를 반복해서 설명한다</span></div>
+    </div>
+    <div class="box-blue" style="margin-top:auto;padding:22px 24px;border-radius:12px;background:var(--blue);color:#fff">
+      <div style="font-size:18px;font-weight:800;letter-spacing:.08em;color:#fff;opacity:.85">기획 방향</div>
+      <p style="margin:8px 0 0;font-size:24px;line-height:1.45;font-weight:800">고객 조건 파악과 차량 안내는 AI 상담이 먼저 맡고, 차량 상태는 3D 뷰어로 함께 보여주는 서비스를 기획했습니다.</p>
+    </div>
+  </div>
+  <p class="cap" style="position:absolute;left:120px;bottom:40px;margin:0">출처: 문제정의 기획서(CPR) 1.0–4.0 · 리본카 세일즈 매니저 설문 (2025.07) · 최종 발표 p4–6 · 딜러 인터뷰 (구두 확인)</p>
+  <div class="pg">05</div>
+</div></section>
+
+<!-- 06 KOLON DECISION -->
+<section class="frame" aria-label="코오롱 의사결정"><div class="slide">
+  <style>
+    .dt{display:grid;grid-template-columns:300px 1fr 1fr 120px;gap:32px;padding:18px 32px;font-size:21px;line-height:1.55;align-items:start;border-top:1px solid var(--border)}
+    .dt b{font-weight:700;font-size:22px}.dt span{color:var(--text-2);font-weight:400}
+    .dt.h{padding:16px 32px;font-size:18px;font-weight:700;color:var(--text-2);border-top:0}
+    .dt.on{background:linear-gradient(120deg,#24467A 0%,#1B3360 50%,#152847 100%);padding:24px 32px}
+    .dt.on b{color:#fff;font-size:27px;font-weight:800}
+    .dt.on span{color:#fff;font-size:26px;font-weight:700}
+  </style>
+  <div class="glow" style="right:-260px;top:-300px;width:800px;height:800px;background:radial-gradient(closest-side,rgba(76,141,255,.14),rgba(76,141,255,0))"></div>
+  <div class="steps glass" aria-label="장표 단계"><span>Problem</span><span class="on">Decision</span><span>Solution</span><span>Result</span></div>
+  <div style="position:absolute;left:120px;top:88px;width:1680px">
+    <div class="eb">CASE 01 · DECISION</div>
+    <h2 class="h1">딜러 대화 학습 데이터가 없어, 파인튜닝 대신 세일즈 이론을<br>프롬프트로 구조화해 넣는 방식을 택했습니다.</h2>
+    <p class="lead">대화 데이터를 그대로 학습시키면 화법만 따라 하고 판매 전략은 반영되지 않는다는 점도 판단 기준이었습니다.</p>
+  </div>
+  <div class="card" style="position:absolute;left:120px;right:120px;top:345px;overflow:hidden">
+    <div class="dt h"><span>검토한 방식</span><span>필요한 조건</span><span>프로젝트 상황</span><span>판단</span></div>
+    <div class="dt"><b>파인튜닝 (QLoRA 등)</b><span>대규모 판매 대화 데이터와 GPU 학습<br><span style="font-size:17px">참고 사례: GPU 4장으로 11시간 학습</span></span><span>학습할 딜러 대화 데이터가 없음<br><span style="font-size:18px">AI로 대화 데이터셋을 생성하더라도 잘못된 정보를 전달한 내용이 포함될 우려</span></span><span>제외</span></div>
+    <div class="dt"><b>강화학습 + 전용 데이터셋</b><span>의도 · 감정 · 설득 전략을 라벨링한 대화 데이터셋 구축</span><span>라벨링할 원본 대화 데이터가 없음</span><span>제외</span></div>
+    <div class="dt"><b>딜러 상담 대화 모방</b><span>숙련 딜러의 실제 상담 대화 예시</span><span>딜러 노하우는 경험 기반이라 데이터로 옮기기 어렵고, 표면적인 화법만 학습됨</span><span>제외</span></div>
+    <div class="dt on"><b>세일즈 이론 구조화</b><span>SPIN 질문법과 Nudge 기법을 세일즈 지식으로 정의</span><span>Planner 에이전트의 3단계 추론(리드 판단 → 액션 결정 → 플랜 생성)에 적용</span><b style="color:#9DBEFF">선택</b></div>
+  </div>
+  <div style="position:absolute;left:120px;right:120px;top:848px;display:grid;grid-template-columns:1fr 1fr;gap:24px">
+    <div class="box-deep" style="padding:26px 32px;border-radius:12px;background:#2F6FE0;color:#fff"><div style="font-size:24px;font-weight:800">SPIN 질문법</div><p style="margin:8px 0 0;font-size:22px;line-height:1.5;font-weight:700">상황(S) → 문제(P) → 시사(I) → 해결 가치(N) 순서로 질문해 고객 조건과 우려를 파악</p></div>
+    <div class="box-deep" style="padding:26px 32px;border-radius:12px;background:#2F6FE0;color:#fff"><div style="font-size:24px;font-weight:800">Nudge 기법</div><p style="margin:8px 0 0;font-size:22px;line-height:1.5;font-weight:700">앵커링, 손실회피, 기본값 효과 등을 응답 플랜마다 다르게 조합해 3개 플랜을 생성</p></div>
+  </div>
+  <p class="cap" style="position:absolute;left:120px;bottom:40px;margin:0">출처: 논문 리서치 정리본 p5–9 · 문제정의 기획서(CPR) 4.0 p10 · 최종 발표 p10–15, p18 · 판단 사유는 프로젝트 당시 기준 (본인 확인)</p>
+  <div class="pg">06</div>
+</div></section>
+
+<!-- 07 KOLON SOLUTION -->
+<section class="frame" aria-label="코오롱 솔루션"><div class="slide">
+  <style>
+    .fl{display:grid;grid-template-columns:200px 40px 1fr 40px 1.2fr 40px 1.15fr 40px 1fr;align-items:stretch}
+    .fl .ar{display:flex;align-items:center;justify-content:center;color:#B0B8C6;font-size:22px}
+    .fl .bx{padding:28px 24px}
+    .fl small{display:block;font-size:16px;font-weight:800;letter-spacing:.08em;color:var(--blue-ink)}
+    .fl b{display:block;margin-top:6px;font-size:27px;font-weight:800}
+    .fl p{margin:12px 0 0;font-size:20px;line-height:1.5;color:var(--text-2)}
+    .cr{padding:26px 30px}
+    .cr b{display:block;font-size:25px;font-weight:800}
+    .cr p{margin:12px 0 0;font-size:22px;line-height:1.55;color:var(--text-2)}
+  </style>
+  <div class="glow" style="right:-260px;top:-300px;width:800px;height:800px;background:radial-gradient(closest-side,rgba(76,141,255,.14),rgba(76,141,255,0))"></div>
+  <div class="steps glass" aria-label="장표 단계"><span>Problem</span><span>Decision</span><span class="on">Solution</span><span>Result</span></div>
+  <div style="position:absolute;left:120px;top:88px;width:1680px">
+    <div class="eb">CASE 01 · SOLUTION</div>
+    <h2 class="h1">고객 질문을 Router · Planner · Evaluator 3개 에이전트가 나눠 처리하고,<br>답변 내용에 맞춰 3D 뷰어 화면이 움직이도록 설계했습니다.</h2>
+    <p class="lead">응답 생성과 평가를 분리한 이유는 상담 성공 여부를 판단하고, AI가 어느 단계에서 잘못된 답변을 생성했는지 파악하기 위해서입니다.</p>
+  </div>
+  <div class="fl" style="position:absolute;left:120px;right:120px;top:380px">
+    <div class="box-navy bx" style="border-radius:12px;background:var(--navy);color:#fff;display:flex;flex-direction:column;justify-content:center"><b style="margin:0;font-size:25px">고객 질문</b><p style="color:#B8C4D9;font-size:19px">예산 · 용도 · 차량 질문</p></div>
+    <div class="ar">→</div>
+    <div class="card bx"><small>AGENT 1</small><b>Router</b><p>질문 유형 분류, 예산 · 선호 차종 추출, DB 검색 여부 판단</p></div>
+    <div class="ar">→</div>
+    <div class="card bx"><small>AGENT 2</small><b>Planner</b><p>리드 타입 판단 → SPIN 액션 결정 → Nudge 조합으로 응답 플랜 3개 생성</p></div>
+    <div class="ar">→</div>
+    <div class="card bx"><small>AGENT 3</small><b>Evaluator</b><p>데이터 무결성 · 인텐트 정합성 · 세일즈 효용성을 1–5점으로 채점해 최고점 플랜 선택</p></div>
+    <div class="ar">→</div>
+    <div class="card bx" style="border-color:var(--blue)"><small>OUTPUT</small><b>답변 + 3D 연출</b><p>답변 내용에 맞춰 카메라 Shot · Angle · Speed 조절 (3VVG)</p></div>
+  </div>
+  <div class="eb" style="position:absolute;left:120px;top:690px;font-size:17px">DESIGN RULES · 설계하며 정한 기준</div>
+  <div style="position:absolute;left:120px;right:120px;top:726px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
+    <div class="card cr"><b>생성과 평가 분리</b><p>한 에이전트가 답을 만들고 평가까지 하면 자기 답을 사후에 합리화할 수 있어, 생성(Planner)과 평가(Evaluator)를 나눴습니다.</p></div>
+    <div class="card cr"><b>리드 타입으로 성공 판정</b><p>처음 쓴 3축 가중치 방식은 성공 여부를 평가하기 어려워, Cold · Warm · Hot 리드 타입으로 바꾸고 1단계 이상 오르면 성공으로 봤습니다.</p></div>
+    <div class="card cr"><b>차량 정보 무결성 규칙</b><p>검색 결과와 다른 차량 정보가 들어간 플랜은 0점 처리하고, 동점이면 고객 의도에 더 맞는 플랜을 고르도록 했습니다.</p></div>
+  </div>
+  <p class="cap" style="position:absolute;left:120px;bottom:40px;margin:0">에이전트 구조는 팀 논의로 결정 · 서비스 시스템 · 프롬프트 설계는 본인, 3D 구현 · TTS · 평가지표 설계는 팀원 담당 (결과보고서 p4) · 출처: 최종 발표 p14–21, p28–30 · PRD v.5 p5–6 · 프롬프트 설계 문서</p>
+  <div class="pg">07</div>
+</div></section>
+
+<!-- 08 KOLON RESULT -->
+<section class="frame" aria-label="코오롱 결과"><div class="slide">
+  <style>
+    .mt{padding:30px 32px}
+    .mt .l{font-size:16px;font-weight:600;color:var(--text-2)}
+    .mt .v{margin-top:10px;font-size:44px;line-height:1.1;font-weight:700;white-space:nowrap}
+    .mt .c{margin-top:12px;font-size:15px;line-height:1.55;color:var(--text-2)}
+    .vo{display:grid;grid-template-columns:72px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--border);font-size:21px;line-height:1.55}
+    .vo b{font-weight:700;font-size:22px}.vo span{font-weight:400}
+  </style>
+  <div class="glow" style="right:-260px;top:-300px;width:800px;height:800px;background:radial-gradient(closest-side,rgba(76,141,255,.14),rgba(76,141,255,0))"></div>
+  <div class="steps glass" aria-label="장표 단계"><span>Problem</span><span>Decision</span><span>Solution</span><span class="on">Result</span></div>
+  <div style="position:absolute;left:120px;top:88px;width:1680px">
+    <div class="eb">CASE 01 · RESULT</div>
+    <h2 class="h1">기본 RAG 대비 감성 품질 점수를 3.75점에서 6.38점으로 높이며,<br>AI 상담 경험의 개선 효과를 확인했습니다.</h2>
+    <p class="lead">참여자 6명(Cold · Warm · Hot 각 2명)이 두 챗봇을 모두 쓰고 차량 3대 중 구매 또는 보류를 결정했습니다. 피실험자 내 A/B 교차 설계, Wilcoxon 검정.</p>
+  </div>
+  <div style="position:absolute;left:120px;right:120px;top:380px;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:24px;align-items:stretch">
+    <div class="mt box-navy" style="border-radius:12px;color:#fff"><div class="l" style="font-size:21px;font-weight:800;color:#fff">딜러 1차 상담 시간</div><div class="v" style="margin-top:14px;font-size:72px;color:#fff">30분 → 10분</div><div class="c" style="color:#C9D3E4">30분: 딜러 인터뷰 구두 확인 · 10분: 사용자 테스트(n=6) 세션 평균</div></div>
+    <div class="card mt"><div class="l">UEQ 감성 품질 중앙값</div><div class="v" style="color:var(--blue)">3.75 → 6.38</div><div class="c">흥미 · 재미 · 최첨단 문항 p&lt;.05<br>기본 RAG 챗봇 → K-MSA</div></div>
+    <div class="card mt"><div class="l">SUS 사용성 총점</div><div class="v">차이 없음</div><div class="c">p=.562<br>사용 자신감 문항만 상승 경향 (p=.083)</div></div>
+    <div class="card mt"><div class="l">과업 후 구매 의향 응답</div><div class="v">3명 → 4명</div><div class="c">기본 RAG 챗봇 → K-MSA<br>6명 중 응답 수 (기술 통계)</div></div>
+  </div>
+  <div style="position:absolute;left:120px;right:120px;top:672px;display:grid;grid-template-columns:1.2fr 1fr;gap:24px">
+    <div class="card" style="padding:28px 32px">
+      <div class="eb" style="font-size:17px">USER FEEDBACK · K-MSA 사용 후 주관식 응답</div>
+      <div style="margin-top:12px">
+        <div class="vo" style="border-top:0"><b style="color:var(--blue-ink)">좋음</b><span>“3D로 트렁크 위치를 바로 확인할 수 있는 게 진짜 좋았어요.”</span></div>
+        <div class="vo"><b style="color:var(--blue-ink)">좋음</b><span>“차량을 보여주면서 설명해주니 이해가 쉽고 편리함”</span></div>
+        <div class="vo"><b style="color:#C2410C">개선</b><span>“답변이 너무 오래 걸린다. 그리고 내가 요구한걸 바로 안 알려주고 질문이 너무 많다.”</span></div>
+      </div>
+    </div>
+    <div class="card" style="padding:28px 32px">
+      <div class="eb" style="font-size:17px">NEXT · 다음 개선 과제</div>
+      <div style="margin-top:16px;display:flex;flex-direction:column;gap:14px;font-size:18px;line-height:1.55;color:var(--text-2)">
+        <span><b style="color:var(--text)">응답 지연</b> · 대기 시간 관련 부정 응답 4건</span>
+        <span><b style="color:var(--text)">질문 수 조절</b> · 되묻는 질문이 많다는 응답</span>
+        <span><b style="color:var(--text)">실매물 연동</b> · 실제 차량 데이터 확대 요구</span>
+        <span><b style="color:var(--text)">후속 검증</b> · 실제 딜러 상담 시간 변화는 측정하지 못함</span>
+      </div>
+    </div>
+  </div>
+  <p class="cap" style="position:absolute;left:120px;bottom:40px;margin:0">n=6 탐색적 평가 · 출처: 최종 발표 p36–44 · 사용자결과분석_v2.xlsx · 사용자 설문 결과</p>
+  <div class="pg">08</div>
+</div></section>
+
+
+<!-- ===================== CASE 02 JOBFOLIO ===================== -->
+<section class="frame" id="jobfolio" aria-label="Jobfolio 표지"><div class="slide pcov" style="background:linear-gradient(160deg,#F4F7FF 0%,#E0E8FB 45%,#BFCFF3 100%)">
+  <svg aria-hidden="true" viewBox="0 0 1920 1080" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:1920px;height:1080px">
+    <defs>
+      <linearGradient id="wa-jobfolio" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".6" stop-color="#E0E8FB" stop-opacity=".9"/><stop offset="1" stop-color="#A3B9EC" stop-opacity="1"/></linearGradient>
+      <linearGradient id="wb-jobfolio" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A3B9EC" stop-opacity=".75"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85"/><stop offset="1" stop-color="#E0E8FB" stop-opacity=".7"/></linearGradient>
+      <linearGradient id="wc-jobfolio" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#E0E8FB" stop-opacity=".2"/></linearGradient>
+      <filter id="wf-jobfolio" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="10"/></filter>
+      <filter id="wg-jobfolio" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    </defs>
+    <path d="M760 0 C 1040 230, 1420 300, 1920 110 L1920 0 Z" fill="url(#wc-jobfolio)" filter="url(#wf-jobfolio)"/>
+    <path d="M0 560 C 460 420, 860 820, 1920 460 L1920 1080 L0 1080 Z" fill="url(#wa-jobfolio)" filter="url(#wf-jobfolio)"/>
+    <path d="M0 760 C 560 600, 1060 1010, 1920 700 L1920 1080 L0 1080 Z" fill="url(#wb-jobfolio)" filter="url(#wf-jobfolio)"/>
+    <path d="M-40 548 C 440 400, 860 806, 1960 446" fill="none" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="3" filter="url(#wg-jobfolio)"/>
+    <path d="M-40 752 C 560 590, 1060 1000, 1960 690" fill="none" stroke="#FFFFFF" stroke-opacity=".75" stroke-width="2" filter="url(#wg-jobfolio)"/>
+  </svg>
+  <div class="meta"><span><b>TYPE</b>Personal Project · 1인</span><span><b>PERIOD</b>26.12.16 – 26.12.17</span><span><b>ROLE</b>기획 · 디자인 · 구현 지시 · 배포</span><span><b>LINK</b>jobfolio-alpha.vercel.app</span></div>
+  <div style="position:absolute;left:120px;top:190px;width:820px">
+    <div class="ceb">CASE 02 · 0→1 AI SERVICE</div>
+    <h2 class="ttl">Jobfolio</h2>
+    <p class="sub">채용공고와 지원 문서를 한곳에서 관리하는<br>취업 준비 관리 웹 서비스</p>
+    <dl>
+      <dt>BUILD</dt><dd>PRD 작성 후 Claude Code로 구현, Vercel 배포<br>Claude API 6개 기능 · 토스페이먼츠 테스트 결제</dd>
+      <dt>STATUS</dt><dd>배포 완료 · 실사용자 검증 전 (KPI 미측정)</dd>
+    </dl>
+    <div class="tags" style="margin-top:36px"><span>PRD</span><span>AI 가드레일 설계</span><span>LLM API</span><span>결제 연동</span><span>Claude Code</span></div>
+  </div>
+  <img src="img/imac_jobfolio.png" alt="iMac 화면 속 Jobfolio 대시보드" style="position:absolute;left:1010px;top:250px;width:800px;height:auto">
+  <p style="position:absolute;left:1010px;width:800px;top:972px;margin:0;text-align:center;font-size:17px;color:#475467">배포 화면 (2026.12.17 캡처) · 화면 속 기업과 공고는 서비스에 내장된 샘플 데이터</p>
+  <div class="pg">09</div>
+</div></section>
+
+<section class="frame" aria-label="Jobfolio 문제 정의"><div class="slide">
+  <div class="steps glass" aria-label="장표 단계"><span class="on">Problem</span><span>Hypothesis</span><span>Features</span><span>System</span></div>
+  <div style="position:absolute;left:120px;top:88px;width:1680px">
+    <div class="eb">CASE 02 · PROBLEM</div>
+    <h2 class="h1">취업 준비 과정에서 겪은 불편을 출발점으로,<br>채용공고 탐색부터 지원 관리까지의 문제를 정의했습니다.</h2>
+    <p class="lead">취업 준비를 하다 보면 정작 "준비"보다 "관리"에 더 많은 시간이 듭니다. 이 불편을 문제 3개로 나누고 기존 서비스와 비교했습니다.</p>
+  </div>
+  <div style="position:absolute;left:120px;right:120px;top:350px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
+    <div class="card" style="padding:24px 30px"><div style="font-size:24px;font-weight:800;color:var(--blue-ink)">01</div><div style="margin-top:12px;font-size:28px;font-weight:800">채용공고 파편화</div><p style="margin:12px 0 0;font-size:22px;line-height:1.55;color:var(--text-2)">플랫폼마다 공고와 북마크가 따로 쌓여, 마감일과 지원 여부를 노션·엑셀에 손으로 옮겨 적습니다.</p></div>
+    <div class="card" style="padding:24px 30px"><div style="font-size:24px;font-weight:800;color:var(--blue-ink)">02</div><div style="margin-top:12px;font-size:28px;font-weight:800">문서 버전 추적의 어려움</div><p style="margin:12px 0 0;font-size:22px;line-height:1.55;color:var(--text-2)">기업마다 문서를 고치다 보면 어느 회사에 어떤 버전을 냈는지 추적이 안 됩니다.</p></div>
+    <div class="card" style="padding:24px 30px"><div style="font-size:24px;font-weight:800;color:var(--blue-ink)">03</div><div style="margin-top:12px;font-size:28px;font-weight:800">반복 작업</div><p style="margin:12px 0 0;font-size:22px;line-height:1.55;color:var(--text-2)">공고마다 JD를 분석하고, 쓸 경험을 고르고, 자기소개서를 다시 씁니다.</p></div>
+  </div>
+  <style>
+    .cr2{display:grid;grid-template-columns:260px 1fr 1.2fr 1.5fr;gap:20px;align-items:center;padding:20px 0;border-top:1px solid var(--border);font-size:22px;line-height:1.45;font-weight:400}
+    .cr2.h{border-top:0;padding:6px 0 10px;font-size:17px;font-weight:700;color:var(--text-2)}
+    .cr2 b{font-size:23px;font-weight:700}.cr2 b small{font-size:15px;font-weight:500;color:var(--text-2)}
+    .cr2 span{color:var(--text-2)}
+    .cr2 em{font-style:normal;font-weight:800;color:var(--blue-ink)}
+    .cr2 em::before{content:"→ ";color:var(--blue)}
+  </style>
+  <div style="position:absolute;left:120px;right:120px;top:592px;bottom:84px;display:grid;grid-template-columns:1fr;gap:24px">
+    <div class="card" style="padding:22px 30px 14px">
+      <div class="eb" style="font-size:17px">COMPARISON · 기존 서비스와의 차이</div>
+      <div class="cmp" style="margin-top:10px">
+        <div class="cr2 h"><span>서비스</span><span>잘하는 것</span><span>아쉬운 점</span><span>Jobfolio의 접근</span></div>
+        <div class="cr2"><b>채용 플랫폼<br><small>사람인 · 원티드 등</small></b><span>공고 탐색, 지원</span><span>자기 플랫폼 공고만 관리</span><em>URL 기반으로 모든 플랫폼 공고 통합</em></div>
+        <div class="cr2"><b>자소서 서비스</b><span>자기소개서 작성</span><span>포트폴리오 · 지원 이력과 분리</span><em>공고별 제출 문서 연결</em></div>
+        <div class="cr2"><b>노션 / 엑셀</b><span>자유로운 기록</span><span>모든 입력이 수동</span><em>자동 추출 + AI 분류로 입력 부담 축소</em></div>
+      </div>
+    </div>
+  </div>
+  <p class="cap" style="position:absolute;left:120px;bottom:40px;margin:0">출처: PRD_Jobfolio_v2.0 1.1–2.1 · README 2장 · 문제는 본인 경험에서 출발한 가설(사용자 인터뷰 · 설문 없음)</p>
+  <div class="pg">10</div>
+</div></section>
+
+<section class="frame" aria-label="Jobfolio 가설과 지표"><div class="slide">
+  <style>
+    .hy{padding:26px 30px}
+    .hy i{font-style:normal;font-size:25px;font-weight:800;color:#9DBEFF}
+    .hy b{display:block;margin-top:8px;font-size:26px;font-weight:800}
+    .hy p{margin:10px 0 0;font-size:24px;line-height:1.45;font-weight:600;color:#fff}
+    .kp{display:grid;grid-template-columns:1fr 96px;gap:16px;align-items:center;padding:13px 0;border-top:1px solid var(--border);font-size:21px}
+    .kp b{font-size:28px;font-weight:800;color:var(--blue);text-align:right}
+    .pr2{padding:16px 0;border-top:1px solid var(--border)}
+    .pr2 b{display:block;font-size:22px;font-weight:800;color:var(--text)}
+    .pr2 span{display:block;margin-top:6px;font-size:18px;line-height:1.5;color:var(--text-2)}
+  </style>
+  <div class="steps glass" aria-label="장표 단계"><span>Problem</span><span class="on">Hypothesis</span><span>Features</span><span>System</span></div>
+  <div style="position:absolute;left:120px;top:88px;width:1680px">
+    <div class="eb">CASE 02 · HYPOTHESIS</div>
+    <h2 class="h1">PRD에서 검증할 가설 3가지와 초기 목표 지표를 먼저 정하고,<br>AI를 어떻게 쓸지 기획 원칙을 세웠습니다.</h2>
+    <p class="lead">Discover → Define → Develop → Deploy 순서로 PRD를 작성한 뒤 구현했습니다. 지표는 아직 측정하지 않은 초기 목표입니다.</p>
+  </div>
+  <div style="position:absolute;left:120px;top:342px;width:560px;font-size:26px;font-weight:800;color:var(--text)">핵심 기능</div>
+  <div style="position:absolute;left:120px;top:392px;width:560px;display:flex;flex-direction:column;gap:16px">
+    <div class="hy box-navy" style="border-radius:12px"><i>01 · 공고 통합 관리</i><p style="margin-top:8px">URL 하나로 공고를 모을 수 있으면, 공고를 찾고 정리하는 시간이 줄어든다.</p></div>
+    <div class="hy box-navy" style="border-radius:12px"><i>02 · 문서 통합 관리</i><p style="margin-top:8px">제출 문서를 공고에 연결해 두면, 문서를 찾고 버전을 관리하는 시간이 줄어든다.</p></div>
+    <div class="hy box-navy" style="border-radius:12px"><i>03 · AI 지원 보조</i><p style="margin-top:8px">내 경험을 DB로 만들어 JD와 연결하면, 새 공고에 지원할 때 기존 경험을 더 쉽게 재활용한다.</p></div>
+  </div>
+  <div class="card" style="position:absolute;left:704px;top:350px;width:520px;bottom:84px;padding:26px 30px">
+    <div class="eb" style="font-size:17px">KPI · 핵심 지표 (초기 목표)</div>
+    <div style="margin-top:10px">
+      <div class="kp" style="border-top:0"><span>가입자 중 공고 등록 사용자</span><b>60%</b></div>
+      <div class="kp"><span>가입자 중 문서 업로드 사용자</span><b>40%</b></div>
+      <div class="kp"><span>공고에 문서를 연결한 사용자</span><b>40%</b></div>
+      <div class="kp"><span>활성 사용자 중 AI 기능 이용자</span><b>30%</b></div>
+      <div class="kp"><span>가입 후 7일 내 재방문</span><b>30%</b></div>
+    </div>
+    <p class="cap" style="margin:14px 0 0;font-size:16px">실사용자 데이터가 없어 아직 측정하지 않았습니다.</p>
+  </div>
+  <div class="card" style="position:absolute;left:1248px;right:120px;top:350px;bottom:84px;padding:26px 30px">
+    <div class="eb" style="font-size:20px">PRINCIPLES · 기획 원칙</div>
+    <div style="margin-top:8px">
+      <div class="pr2" style="border-top:0"><b>AI는 거짓말하지 않는다</b><span>원문에 없는 경험 · 수치는 만들지 않고, AI가 뽑은 경험은 사용자가 확인해야 확정</span></div>
+      <div class="pr2"><b>AI가 실패해도 서비스는 멈추지 않는다</b><span>API 오류 시 규칙 기반 결과로 대신하고 화면에 표시</span></div>
+      <div class="pr2"><b>플랫폼 약관을 존중한다</b><span>자동 수집이 안 되면 우회하지 않고 수동 입력으로 안내</span></div>
+      <div class="pr2"><b>데스크탑 업무 도구처럼</b><span>공고 비교 · 칸반 · 문서 관리를 넓은 화면 한곳에서</span></div>
+    </div>
+  </div>
+  <p class="cap" style="position:absolute;left:120px;bottom:40px;margin:0">출처: README 3장 · PRD_Jobfolio_v2.0 2장, Appendix · 지표 수치는 PRD의 초기 가설</p>
+  <div class="pg">11</div>
+</div></section>
+
+<section class="frame" aria-label="Jobfolio 주요 기능"><div class="slide">
+  <style>
+    .ft{padding:32px 34px}
+    .ft small{display:block;font-size:18px;font-weight:800;letter-spacing:.06em;color:var(--blue-ink)}
+    .ft b{display:block;margin-top:8px;font-size:29px;font-weight:800}
+    .ft ul{margin:16px 0 0;padding-left:22px;font-size:22px;line-height:1.55;color:var(--text-2)}
+    .ft li+li{margin-top:4px}
+  </style>
+  <div class="steps glass" aria-label="장표 단계"><span>Problem</span><span>Hypothesis</span><span class="on">Features</span><span>System</span></div>
+  <div style="position:absolute;left:120px;top:88px;width:1680px">
+    <div class="eb">CASE 02 · FEATURES</div>
+    <h2 class="h1">공고 URL 하나로 등록부터 문서 연결, AI 지원 준비까지<br>지원 과정 전체를 한 서비스 안에서 관리하도록 기능을 구성했습니다.</h2>
+    <p class="lead">PRD의 기능 요구사항(F-01~F-08) 중 확장 프로그램을 뺀 기능을 MVP로 구현해 배포했습니다.</p>
+  </div>
+  <div style="position:absolute;left:120px;right:120px;top:350px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px">
+    <div class="card ft"><small>F-01</small><b>채용공고 등록 · 관리</b><ul><li>URL 입력 → 기업명 · 직무 · 마감일 · JD 자동 추출</li><li>AI가 기업 형태 · 산업을 근거와 함께 분류</li></ul></div>
+    <div class="card ft"><small>F-02</small><b>지원 현황 관리</b><ul><li>관심 공고부터 최종 결과까지 8단계</li><li>드래그 앤 드롭 칸반, 일정 · 메모 기록</li></ul></div>
+    <div class="card ft"><small>F-03</small><b>문서 라이브러리 · 버전 관리</b><ul><li>이력서 · 자소서 · 포트폴리오 버전 관리</li><li>제출 확정 시 스냅샷 저장</li></ul></div>
+    <div class="card ft"><small>F-04</small><b>경험 DB</b><ul><li>문서에서 프로젝트 · 역할 · 성과 추출</li><li>원문 근거 문장 표시, 사용자 확인 후 확정</li></ul></div>
+    <div class="card ft"><small>F-05</small><b>AI 지원 도우미</b><ul><li>JD 분석 · 경험 매칭 · 적합도와 이유</li><li>고른 경험만 근거로 자기소개서 초안</li></ul></div>
+    <div class="card ft"><small>F-06 · F-08</small><b>대시보드 · 결제</b><ul><li>마감 임박 공고 · 일정 · 파이프라인 요약</li><li>토스페이먼츠 Premium 30일 이용권 (테스트 환경)</li></ul></div>
+  </div>
+  <div class="box-navy" style="position:absolute;left:120px;right:120px;top:850px;height:120px;border-radius:12px;color:#fff;display:flex;align-items:center;gap:36px;padding:0 40px">
+    <div style="font-size:18px;font-weight:800;letter-spacing:.08em;color:#9DBEFF;white-space:nowrap">USER FLOW</div>
+    <div style="display:flex;align-items:center;gap:14px;font-size:22px;font-weight:700;flex-wrap:wrap">
+      <span>공고 URL 붙여넣기</span><span style="color:#9DBEFF">→</span><span>자동 추출 · AI 분류</span><span style="color:#9DBEFF">→</span><span>문서 업로드 · 경험 DB</span><span style="color:#9DBEFF">→</span><span>JD · 경험 매칭</span><span style="color:#9DBEFF">→</span><span>자소서 초안</span><span style="color:#9DBEFF">→</span><span>제출 문서 연결 · 지원 현황</span>
+    </div>
+  </div>
+  <p class="cap" style="position:absolute;left:120px;bottom:40px;margin:0">출처: README 4장 · 결제는 토스 테스트 환경으로 실제 결제는 이루어지지 않음 · Chrome 확장 프로그램(F-07)은 미구현</p>
+  <div class="pg">12</div>
+</div></section>
+
+<section class="frame" aria-label="Jobfolio 시스템 구조"><div class="slide">
+  <style>
+    .nd{border-radius:12px;padding:18px 22px;font-size:19px;line-height:1.45}
+    .nd b{display:block;font-size:22px;font-weight:800}
+    .nd span{display:block;margin-top:4px;color:var(--text-2);font-size:17px}
+    .rt{padding:14px 18px;border-radius:10px;background:#fff;border:1px solid var(--border);font-size:17px;line-height:1.4}
+    .rt code{display:block;font-family:inherit;font-size:18px;font-weight:800;color:var(--blue-ink)}
+    .ar2{display:flex;align-items:center;justify-content:center;color:#98A2B3;font-size:26px;font-weight:700}
+    .ts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 28px}
+    .ts div{font-size:16px;line-height:1.45;color:var(--text-2)}
+    .ts b{display:block;font-size:18px;font-weight:800;color:var(--text)}
+  </style>
+  <div class="steps glass" aria-label="장표 단계"><span>Problem</span><span>Hypothesis</span><span>Features</span><span class="on">System</span></div>
+  <div style="position:absolute;left:120px;top:88px;width:1680px">
+    <div class="eb">CASE 02 · SYSTEM</div>
+    <h2 class="h1">PRD를 바탕으로 Claude Code로 코드를 구현하고,<br>AI · 결제 기능을 붙여 Vercel로 웹에 배포했습니다.</h2>
+    <p class="lead">공고 불러오기 · AI 분석 · 결제는 서버에서 처리하고, 공고와 문서 데이터는 지금은 사용자 브라우저에 저장합니다.</p>
+  </div>
+  <div class="card" style="position:absolute;left:120px;right:120px;top:340px;height:430px;padding:30px 36px;display:grid;grid-template-columns:260px 60px 1fr 60px 330px;align-items:center">
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <div class="nd box-navy" style="color:#fff"><b>사용자 브라우저</b><span style="color:#C9D3E4">Next.js 웹 화면</span></div>
+      <div class="nd" style="background:#F2F5FA;border:1px dashed #C5CEDB"><b>localStorage · IndexedDB</b><span>공고 · 문서 · 경험 데이터</span></div>
+    </div>
+    <div class="ar2">→</div>
+    <div class="nd" style="background:linear-gradient(160deg,#EEF4FF,#E3ECFC);border:1px solid #C9D8F5;padding:20px 24px">
+      <b style="font-size:21px">Next.js API Routes · Vercel</b>
+      <div style="margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <div class="rt"><code>/api/jobs/extract</code>공고 수집</div>
+        <div class="rt"><code>/api/ai/*</code>분류 · JD 분석 · 경험 추출 · 매칭 · 자소서</div>
+        <div class="rt"><code>/api/documents/text</code>DOCX 텍스트 추출</div>
+        <div class="rt"><code>/api/payments/*</code>결제 승인 · 환불</div>
+      </div>
+    </div>
+    <div class="ar2">→</div>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div class="nd" style="background:#fff;border:1px solid var(--border)"><b>채용공고 페이지</b><span>SSRF 방어 후 요청</span></div>
+      <div class="nd" style="background:#fff;border:1px solid var(--border)"><b>Claude API</b><span>Zod 스키마 구조화 출력</span></div>
+      <div class="nd" style="background:#fff;border:1px solid var(--border)"><b>토스페이먼츠</b><span>서버 금액 재검증 후 승인 · 취소</span></div>
+    </div>
+  </div>
+  <div style="position:absolute;left:120px;right:120px;top:800px">
+    <div class="eb" style="font-size:16px">TECH STACK</div>
+    <div class="ts" style="margin-top:12px">
+      <div><b>Next.js 16 · React 19</b>화면과 서버 API를 한 프로젝트에서, 키는 서버에만</div>
+      <div><b>TypeScript · Tailwind v4</b>엔티티 타입 관리, 디자인 토큰으로 UI 통일</div>
+      <div><b>Claude API · Zod</b>분류 · 추출 결과를 스키마대로 받고 검증</div>
+      <div><b>Toss Payments · Vercel</b>국내 결제수단, 서버 승인 · 취소 API, 배포 · 환경변수</div>
+    </div>
+  </div>
+  <p class="cap" style="position:absolute;left:120px;bottom:40px;margin:0">출처: README 5–6장 · 데이터는 브라우저 저장이라 기기마다 따로 보임(로그인 · DB는 다음 단계) · 코드는 Claude Code로 구현</p>
+  <div class="pg">13</div>
+</div></section>
+
+<!-- ===================== CASE 03 CONTEST ===================== -->
+<section class="frame" id="contest" aria-label="공모전 표지"><div class="slide pcov" style="background:linear-gradient(160deg,#F4F7FF 0%,#E4EEF8 45%,#C6D9EF 100%)">
+  <svg aria-hidden="true" viewBox="0 0 1920 1080" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:1920px;height:1080px">
+    <defs>
+      <linearGradient id="wa-contest" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".6" stop-color="#E4EEF8" stop-opacity=".9"/><stop offset="1" stop-color="#A9C4E6" stop-opacity="1"/></linearGradient>
+      <linearGradient id="wb-contest" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A9C4E6" stop-opacity=".75"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85"/><stop offset="1" stop-color="#E4EEF8" stop-opacity=".7"/></linearGradient>
+      <linearGradient id="wc-contest" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#E4EEF8" stop-opacity=".2"/></linearGradient>
+      <filter id="wf-contest" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="10"/></filter>
+      <filter id="wg-contest" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    </defs>
+    <path d="M760 0 C 1040 230, 1420 300, 1920 110 L1920 0 Z" fill="url(#wc-contest)" filter="url(#wf-contest)"/>
+    <path d="M0 560 C 460 420, 860 820, 1920 460 L1920 1080 L0 1080 Z" fill="url(#wa-contest)" filter="url(#wf-contest)"/>
+    <path d="M0 760 C 560 600, 1060 1010, 1920 700 L1920 1080 L0 1080 Z" fill="url(#wb-contest)" filter="url(#wf-contest)"/>
+    <path d="M-40 548 C 440 400, 860 806, 1960 446" fill="none" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="3" filter="url(#wg-contest)"/>
+    <path d="M-40 752 C 560 590, 1060 1000, 1960 690" fill="none" stroke="#FFFFFF" stroke-opacity=".75" stroke-width="2" filter="url(#wg-contest)"/>
+  </svg>
+  <div class="meta"><span><b>TYPE</b>기획 프로젝트 · 2인 팀</span><span><b>PERIOD</b>26.04 – 26.05</span><span><b>ROLE</b>서비스 기획</span><span><b>EVENT</b>2026 정부 모두의 창업 공모전</span></div>
+  <div style="position:absolute;left:120px;top:190px;width:820px">
+    <div class="ceb">CASE 03 · PLANNING PROJECT</div>
+    <h2 class="ttl" style="font-size:104px;line-height:1.08">외식업<br>AI 컨설팅 Agent</h2>
+    <div style="margin-top:22px;display:inline-flex;align-items:center;height:42px;padding:0 20px;border-radius:980px;background:var(--navy);color:#fff;font-size:19px;font-weight:800">공모전 기획 프로젝트 · 구현하지 않은 설계안</div>
+    <p class="sub" style="margin-top:20px">통계로 문제를 좁히고, 유사 서비스를 비교해<br>멀티 에이전트 구조를 설계한 기획 프로젝트</p>
+    <dl>
+      <dt>SCOPE</dt><dd>데스크 리서치 · 유사 서비스 분석 · 에이전트 구조 설계<br>(구현 없이 기획 단계까지)</dd>
+    </dl>
+    <div class="tags" style="margin-top:36px"><span>데스크 리서치</span><span>가설 검증</span><span>경쟁 서비스 분석</span><span>멀티에이전트 설계</span></div>
+  </div>
+  <div style="position:absolute;left:1080px;top:270px;width:720px;display:flex;flex-direction:column;align-items:center;gap:22px">
+    <div class="glass-c" style="width:360px;padding:22px 26px;text-align:center"><div style="font-size:16px;font-weight:700;letter-spacing:.08em;color:#475467">ORCHESTRATOR</div><div style="margin-top:6px;font-size:25px;font-weight:700">맥킨지 7-Step 총괄</div></div>
+    <div style="width:2px;height:28px;background:rgba(23,43,77,.18)"></div>
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px;width:100%">
+      <div class="glass-c" style="padding:22px 8px;text-align:center;font-size:20px;font-weight:600;line-height:1.4">상권<br>분석</div>
+      <div class="glass-c" style="padding:22px 8px;text-align:center;font-size:20px;font-weight:600;line-height:1.4">메뉴<br>개발</div>
+      <div class="glass-c" style="padding:22px 8px;text-align:center;font-size:20px;font-weight:600;line-height:1.4">마케팅<br>&nbsp;</div>
+      <div class="glass-c" style="padding:22px 8px;text-align:center;font-size:20px;font-weight:600;line-height:1.4">공간<br>분석</div>
+      <div class="glass-c" style="padding:22px 8px;text-align:center;font-size:20px;font-weight:600;line-height:1.4">식품<br>위생</div>
+    </div>
+    <div style="width:2px;height:28px;background:rgba(23,43,77,.18)"></div>
+    <div class="glass-c" style="width:100%;padding:20px 26px;display:grid;grid-template-columns:1fr 1fr;gap:16px;font-size:19px;line-height:1.5"><div><b style="display:block;font-size:16px;letter-spacing:.08em;color:#475467">사전 구축</b>컨설팅 지식 RAG 베이스</div><div><b style="display:block;font-size:16px;letter-spacing:.08em;color:#475467">실시간 수집</b>매장 대화 · 외부 API 데이터</div></div>
+    <p style="margin:6px 0 0;font-size:17px;color:#475467">설계한 에이전트 구조 요약 (구현하지 않음)</p>
+  </div>
+  <div class="pg">14</div>
+</div></section>
+
+<section class="frame" aria-label="공모전 기획 배경"><div class="slide">
+  <style>
+    .bg3{padding:26px 28px;display:flex;flex-direction:column}
+    .bg3 .k{font-size:18px;font-weight:800;color:var(--blue-ink)}
+    .bg3 b{display:block;margin-top:8px;font-size:24px;font-weight:800;line-height:1.35}
+    .bg3 .n{margin-top:14px;font-size:44px;line-height:1;font-weight:800;color:var(--blue)}
+    .bg3 p{margin:10px 0 0;font-size:19px;line-height:1.5;color:var(--text-2)}
+    .bg3 .s{margin-top:auto;padding-top:12px;font-size:14px;color:#98A2B3}
+    .cz{padding:24px 28px}
+    .cz b{display:block;font-size:25px;font-weight:800;color:#fff}
+    .cz ul{margin:10px 0 0;padding-left:20px;font-size:20px;line-height:1.55;color:#D5DEEC}
+  </style>
+  <div class="steps glass" aria-label="장표 단계"><span class="on">Background</span><span>Problem</span><span>Research</span><span>Solution</span></div>
+  <div style="position:absolute;left:120px;top:88px;width:1680px">
+    <div class="eb">CASE 03 · BACKGROUND · 기획 프로젝트</div>
+    <h2 class="h1">내수 경제의 완충지대인 자영업이 연간 100만 폐업에 이른 상황에서,<br>폐업이 늘어난 구조적 원인부터 통계로 정리했습니다.</h2>
+    <p class="lead">무역의존도가 높은 한국에서 서민 일자리를 만드는 내수 서비스업이 무너지고 있다는 점을 기획 배경으로 삼았습니다.</p>
+  </div>
+  <div style="position:absolute;left:120px;top:350px;width:1110px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px">
+    <div class="card bg3"><span class="k">01</span><b>수출 의존국인 한국</b><div class="n">94.8%</div><p>무역의존도, 미국 · 중국 · 일본의 약 2배</p><span class="s">OECD (2022)</span></div>
+    <div class="card bg3"><span class="k">02</span><b>방어막인 내수가 약화</b><div class="n">0.1%p</div><p>내수 성장 기여도, OECD 경제규모 상위 10개국 중 최저</p><span class="s">한국은행 (2024)</span></div>
+    <div class="card bg3"><span class="k">03</span><b>일자리는 서비스업이 흡수</b><div class="n">+20.9만</div><p>서비스업 고용 증가, 제조 · 건설업은 1.5만 명 감소</p><span class="s">고용노동부 (2025)</span></div>
+  </div>
+  <div class="box-navy" style="position:absolute;left:1254px;right:120px;top:350px;height:296px;border-radius:12px;padding:28px 32px;color:#fff">
+    <div style="font-size:18px;font-weight:800;letter-spacing:.06em;color:#9DBEFF">자영업의 위기</div>
+    <div style="margin-top:10px;font-size:64px;line-height:1.05;font-weight:800">연간 100만 폐업</div>
+    <p style="margin:14px 0 0;font-size:20px;line-height:1.5;color:#D5DEEC">2024년 폐업 사업자가 통계 집계 이래 처음 100만 명을 넘었고, 하반기부터 월평균 10만 건 이상으로 IMF 외환위기 수준을 넘어섰습니다.</p>
+    <p style="margin:10px 0 0;font-size:14px;color:#9FB0CC">국세청 국세통계 (2024)</p>
+  </div>
+  <div style="position:absolute;left:120px;right:120px;top:668px">
+    <div class="eb" style="font-size:18px">데스크 리서치 결과 INSIGHT</div>
+    <div style="margin-top:6px;font-size:32px;font-weight:800;letter-spacing:-.02em">폐업이 늘어난 3가지 구조적 원인</div>
+    <div style="margin-top:14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px">
+      <div class="box-navy cz" style="border-radius:12px"><b>소비 총량 감소</b><ul><li>소매판매액 3년 연속 감소, 1995년 집계 이래 처음 (국가데이터처)</li></ul></div>
+      <div class="box-navy cz" style="border-radius:12px"><b>소비의 온라인 · 해외 이탈</b><ul><li>온라인 쇼핑 비중 28.2%로 역대 최고</li><li>국외지출 30.9조 원, 전년 대비 22.6% 증가 (한국은행)</li></ul></div>
+      <div class="box-navy cz" style="border-radius:12px"><b>운영비용 급등</b><ul><li>외식업 영업비용 5년 새 46.7% 증가, 영업이익률 12.1% → 8.7%</li><li>최저임금 2015년 대비 79.7% 인상 (농림부)</li></ul></div>
+    </div>
+  </div>
+  <p class="cap" style="position:absolute;left:120px;bottom:40px;margin:0">출처: 공모전 제출본 p4–6 (OECD 2022 · 한국은행 2024 · 고용노동부 2025 · 국세청 국세통계 2024 · 국가데이터처 · 농림부 외식업 경영실태조사)</p>
+  <div class="pg">15</div>
+</div></section>
+
+<section class="frame" aria-label="공모전 문제 정의"><div class="slide">
+  <style>
+    .cs{display:flex;align-items:center;justify-content:center;text-align:center;height:92px;border-radius:12px;font-size:22px;font-weight:700;line-height:1.3;padding:0 10px}
+    .cs.u{background:#EEF1F6;color:#475467;border:1px solid #DDE3EC}
+    .cs.c{background:var(--blue-tint);color:var(--blue-ink);border:1px solid #C9DAFB}
+    .zone{height:84px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:27px;font-weight:800}
+    .hs{padding:22px 26px}
+    .hs .k{font-size:17px;font-weight:800;color:var(--blue-ink)}
+    .hs b{display:block;margin-top:6px;font-size:22px;font-weight:800;line-height:1.35}
+    .hs p{margin:8px 0 0;font-size:18px;line-height:1.5;color:var(--text-2)}
+    .bar{height:12px;border-radius:6px;background:#EEF1F6;overflow:hidden}.bar i{display:block;height:100%;border-radius:6px}
+  </style>
+  <div class="steps glass" aria-label="장표 단계"><span>Background</span><span class="on">Problem</span><span>Research</span><span>Solution</span></div>
+  <div style="position:absolute;left:120px;top:88px;width:1680px">
+    <div class="eb">CASE 03 · PROBLEM · 기획 프로젝트</div>
+    <h2 class="h1">폐업 원인을 통제 불가 영역과 통제 가능 영역으로 나누고,<br>경영 판단 영역에서 컨설팅이 효과를 못 낸 이유를 문제로 정의했습니다.</h2>
+    <p class="lead">구조적 환경은 사장님이 바꿀 수 없지만, 경영 판단은 개입할 수 있는 영역이라고 보고 가설을 세워 검증했습니다.</p>
+  </div>
+  <div class="card" style="position:absolute;left:120px;top:350px;width:820px;bottom:96px;padding:26px 30px">
+    <div class="eb" style="font-size:17px">자영업 폐업 원인 분석</div>
+    <div style="margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:20px">
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div class="cs u">소비 총량 감소</div><div class="cs u">온라인 · 해외 소비 이탈</div><div class="cs u">운영비 급등</div>
+        <div style="text-align:center;font-size:18px;font-weight:800;color:#667085;margin:4px 0">구조적 문제 ↓</div>
+        <div class="zone" style="background:#E4E8EF;color:#344054">통제 불가 영역</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div class="cs c">입지 · 상권 판단 실패</div><div class="cs c">트렌드 메뉴 전략 부재</div><div class="cs c">운영 · 재무관리 미흡</div>
+        <div style="text-align:center;font-size:18px;font-weight:800;color:var(--blue-ink);margin:4px 0">경영 판단 문제 ↓</div>
+        <div class="zone box-blue" style="color:#fff">통제 가능 영역</div>
+      </div>
+    </div>
+    <p class="cap" style="margin:16px 0 0">중소기업중앙회 「2025 소상공인 폐업 실태조사」 · 핀다 오픈업 「자영업자 폐업 원인 설문조사」 (2025.05)</p>
+  </div>
+  <div style="position:absolute;left:964px;right:120px;top:350px;display:flex;flex-direction:column;gap:14px">
+    <div class="card hs"><span class="k">가설 설정</span><b>같은 환경에서 성패가 갈렸다면, 경영 지식의 차이다</b></div>
+    <div class="card hs"><span class="k">가설 검증 · 컨설팅 수혜 521개소 vs 일반 업체</span>
+      <div style="margin-top:10px;display:grid;grid-template-columns:90px 1fr 64px;gap:12px;align-items:center;font-size:17px"><span>수혜 업체</span><div class="bar"><i style="width:68.8%;background:var(--blue)"></i></div><b style="margin:0;font-size:19px">34.4%</b><span>일반 업체</span><div class="bar"><i style="width:36%;background:#98A2B3"></i></div><b style="margin:0;font-size:19px">18.0%</b></div>
+      <p>매출 상승 비율 +16.4%p (경남신용보증재단, 2020)</p></div>
+    <div class="card hs"><span class="k">가설 정교화 · KDI 2,732개소 분석</span><b>그러나 음식숙박업에는 컨설팅 효과가 없었다</b><p>도소매업은 지원 전후 1년 매출 +6,800만 원(p&lt;0.01), 음식숙박업은 통계적으로 유의한 효과 없음. KDI는 시장 포화도와 단기 컨설팅의 한계를 원인으로 지적했습니다.</p></div>
+  </div>
+  <div class="box-navy" style="position:absolute;left:964px;right:120px;bottom:96px;height:96px;border-radius:12px;color:#fff;display:flex;align-items:center;padding:0 28px;font-size:23px;font-weight:800;line-height:1.35">지속적이고, 개인화되고, 언제든지 이용할 수 있는 컨설팅이 필요하다</div>
+  <p class="cap" style="position:absolute;left:120px;bottom:40px;margin:0">출처: 공모전 제출본 p7–9 · 경남신용보증재단 (2020) · 오윤해, 「개인사업자 대상 경영교육 · 컨설팅 지원정책의 효과분석과 시사점」, KDI (2022) p38–39</p>
+  <div class="pg">16</div>
+</div></section>
+
+<section class="frame" aria-label="공모전 리서치"><div class="slide">
+  <style>
+    .sv{display:grid;grid-template-columns:1.5fr 1.1fr 1.3fr 1fr;gap:20px;align-items:center;padding:0 32px;height:48px;border-top:1px solid var(--border);font-size:19px}
+    .sv.h{height:52px;border-top:0;border-radius:10px;font-size:19px;font-weight:800;color:#fff}
+    .sv b{font-weight:700}.sv span{color:var(--text-2)}
+    .ic{display:inline-flex;align-items:center;gap:10px}
+    .ic i{flex:none;width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:13px;font-weight:800;color:#fff}
+    .ic .x{background:#E5484D}.ic .w{background:#F5B300;border-radius:4px;clip-path:polygon(50% 0,100% 100%,0 100%);font-size:11px;padding-top:6px}.ic .o{background:var(--blue)}
+  </style>
+  <div class="steps glass" aria-label="장표 단계"><span>Background</span><span>Problem</span><span class="on">Research</span><span>Solution</span></div>
+  <div style="position:absolute;left:120px;top:88px;width:1680px">
+    <div class="eb">CASE 03 · RESEARCH · 기획 프로젝트</div>
+    <h2 class="h1">수많은 서비스 중, 내 가게의 문제를 함께 고민하고<br>해결해 주는 서비스가 없다는 점을 확인했습니다.</h2>
+    <p class="lead">소상공인에게 필요한 서비스라면 비용 · 지속성 · 개인화를 갖춰야 하지만, 이를 동시에 충족하는 서비스가 없었습니다.</p>
+  </div>
+  <div class="card" style="position:absolute;left:120px;right:120px;top:340px;padding:16px 16px 10px">
+    <div class="sv h box-navy"><span style="color:#fff">서비스 이름</span><span style="color:#fff">비용</span><span style="color:#fff">개인화</span><span style="color:#fff">지속성</span></div>
+    <div class="sv" style="border-top:0"><b>소상공인시장진흥공단 경영컨설팅</b><span>무료</span><span class="ic"><i class="x">✕</i>범용</span><span class="ic"><i class="x">✕</i>1회성</span></div>
+    <div class="sv"><b>더외식 나침반</b><span>무료</span><span class="ic"><i class="w">!</i>데이터 연동 · 해석 없음</span><span class="ic"><i class="x">✕</i>1회성</span></div>
+    <div class="sv"><b>소상공인 AI 챗봇 (소담봇)</b><span>무료체험 후 월 2만원</span><span class="ic"><i class="x">✕</i>FAQ 고정응답</span><span class="ic"><i class="o">✓</i>상시</span></div>
+    <div class="sv"><b>캐시노트</b><span>무료</span><span class="ic"><i class="w">!</i>데이터 조회</span><span class="ic"><i class="o">✓</i>상시</span></div>
+    <div class="sv"><b>캐시노트 멤버십</b><span>월 33,000원</span><span class="ic"><i class="w">!</i>맞춤 해석 없음</span><span class="ic"><i class="o">✓</i>상시</span></div>
+    <div class="sv"><b>오픈업</b><span>무료</span><span class="ic"><i class="w">!</i>입지 · 상권 영역 한정</span><span class="ic"><i class="x">✕</i>창업 후 미지원</span></div>
+    <div class="sv"><b>나이스비즈맵</b><span>상세리포트 1회당 1~5만원</span><span class="ic"><i class="x">✕</i>범용</span><span class="ic"><i class="x">✕</i>1회성</span></div>
+    <div class="sv"><b>티오더 GPT</b><span>월 11,110원</span><span class="ic"><i class="w">!</i>메뉴 관리 한정</span><span class="ic"><i class="o">✓</i>상시</span></div>
+    <div class="sv"><b>르몽</b><span>월 1~2만원</span><span class="ic"><i class="w">!</i>리뷰 영역 한정</span><span class="ic"><i class="o">✓</i>상시</span></div>
+    <div class="sv"><b>골목식당, 유튜브 콘텐츠</b><span>무료</span><span class="ic"><i class="x">✕</i>범용</span><span class="ic"><i class="x">✕</i>비정기</span></div>
+  </div>
+  <p class="cap" style="position:absolute;left:120px;bottom:40px;margin:0">출처: 공모전 제출본 p12–13 · 가격은 공모전 작성 시점 조사 기준 · 유사 서비스 정의: 요식업 사장님의 경영 판단을 돕는 서비스</p>
+  <div class="pg">17</div>
+</div></section>
+
+<section class="frame" aria-label="공모전 솔루션"><div class="slide">
+  <style>
+    .chev{display:flex;gap:6px}
+    .chev div{flex:1;height:76px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:19px;font-weight:800;line-height:1.25;color:#fff;background:linear-gradient(140deg,#2B4A7E,#1B3360);clip-path:polygon(0 0,calc(100% - 22px) 0,100% 50%,calc(100% - 22px) 100%,0 100%,22px 50%);padding:0 18px 0 30px}
+    .chev div:first-child{clip-path:polygon(0 0,calc(100% - 22px) 0,100% 50%,calc(100% - 22px) 100%,0 100%);padding-left:12px}
+    .chev div.on{background:linear-gradient(140deg,#6FA3FF,#3B78EC)}
+    .ab{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:12px;font-weight:800;line-height:1.3}
+    .agt{position:absolute;left:840px;width:320px;height:70px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:22px;font-weight:800;box-shadow:0 10px 24px rgba(23,43,77,.16)}
+    .cyl{position:absolute;left:1290px;width:300px;height:120px;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;padding-top:16px;background:linear-gradient(180deg,#3A5A8C,#1E3A66);border-radius:150px/26px;box-shadow:0 12px 26px rgba(23,43,77,.18)}
+    .cyl::before{content:"";position:absolute;left:0;right:0;top:0;height:52px;border-radius:50%;background:linear-gradient(180deg,#6F8FC2,#47679B)}
+    .cyl span{position:relative}
+    .doc{position:absolute;left:1650px;width:150px;height:66px;background:#fff;border:1px solid #CBD5E1;border-radius:6px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:16px;font-weight:700;line-height:1.3;box-shadow:5px 5px 0 #E4E9F1,10px 10px 0 #D5DDE8}
+  </style>
+  <div class="steps glass" aria-label="장표 단계"><span>Background</span><span>Problem</span><span>Research</span><span class="on">Solution</span></div>
+  <div style="position:absolute;left:120px;top:88px;width:1680px">
+    <div class="eb">CASE 03 · SOLUTION · 기획 프로젝트</div>
+    <h2 class="h1">오케스트레이터가 7-Step 사고 구조를 총괄하고, 4 · 5단계에서<br>전문 에이전트를 골라 병렬 분석한 뒤 통합 권고안을 도출하도록 설계했습니다.</h2>
+    <p class="lead">컨설턴트의 암묵지를 그대로 학습시키는 대신, 검증된 맥킨지 7-Step 방법론을 에이전트의 사고 구조로 넣었습니다.</p>
+  </div>
+  <div class="chev" style="position:absolute;left:120px;right:120px;top:330px">
+    <div>01. 문제 정의</div><div>02. 문제<br>구조화</div><div>03. 이슈<br>우선순위화</div><div class="on">04. 분석<br>계획 수립</div><div class="on">05. 분석<br>실행</div><div>06. 시사점<br>도출</div><div>07. 실행안<br>도출</div>
+  </div>
+
+  <svg aria-hidden="true" width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;left:0;top:0;pointer-events:none">
+    <defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#7C8BA3"/></marker></defs>
+    <g stroke="#7C8BA3" stroke-width="2" stroke-dasharray="6 6" fill="none">
+      <path d="M340 690 H438" marker-end="url(#ah)"/>
+      <path d="M440 740 H342" marker-end="url(#ah)"/>
+      <path d="M720 715 H800 V505 H838" marker-end="url(#ah)"/>
+      <path d="M800 605 H838" marker-end="url(#ah)"/>
+      <path d="M800 715 H838" marker-end="url(#ah)"/>
+      <path d="M800 825 H838" marker-end="url(#ah)"/>
+      <path d="M800 715 V935 H838" marker-end="url(#ah)"/>
+      <path d="M800 690 H722" marker-end="url(#ah)"/>
+      <path d="M1648 483 H1620 V530 H1594" marker-end="url(#ah)"/>
+      <path d="M1648 573 H1620 V530"/>
+      <path d="M1648 673 H1620 V720 H1594" marker-end="url(#ah)"/>
+      <path d="M1648 763 H1620 V720"/>
+    </g>
+    <polygon points="1170,715 1280,470 1280,990" fill="url(#fz)" opacity=".9"/>
+    <defs><linearGradient id="fz" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9D8F5" stop-opacity=".2"/><stop offset="1" stop-color="#9FB9E8" stop-opacity=".55"/></linearGradient></defs>
+  </svg>
+
+  <div class="ab" style="left:120px;top:660px;width:220px;height:110px;background:#fff;border:2px solid #9FB9E8;font-size:22px;color:var(--text)">외식업 사장님<br>질문</div>
+  <div class="ab" style="left:440px;top:640px;width:280px;height:150px;background:linear-gradient(140deg,#24467A,#152847);color:#fff;font-size:26px;box-shadow:0 0 0 3px #6FA3FF,0 16px 36px rgba(23,43,77,.22)">오케스트레이터</div>
+
+  <div class="agt" style="top:470px;background:linear-gradient(120deg,#3B7BEF,#2459C4)">상권 분석 에이전트</div>
+  <div class="agt" style="top:570px;background:linear-gradient(120deg,#7B5CE6,#5B3FC4)">메뉴 개발 에이전트</div>
+  <div class="agt" style="top:680px;background:linear-gradient(120deg,#F0607A,#C93E5C)">마케팅 에이전트</div>
+  <div class="agt" style="top:790px;background:linear-gradient(120deg,#E5484D,#B8323A)">공간 분석 에이전트</div>
+  <div class="agt" style="top:900px;background:linear-gradient(120deg,#F28C3B,#D9661E)">식품 위생 에이전트</div>
+
+  <div class="cyl" style="top:470px"><span>전문가 지식 DB</span></div>
+  <div class="cyl" style="top:660px"><span>실시간 크롤링 데이터</span></div>
+  <div class="ab" style="left:1290px;top:870px;width:300px;height:100px;background:linear-gradient(180deg,#3A5A8C,#1E3A66);color:#fff;font-size:22px;border-radius:8px;box-shadow:0 12px 26px rgba(23,43,77,.18)">실시간 대화 컨텍스트</div>
+
+  <div class="doc" style="top:450px">유튜브 컨설팅<br>영상 스크립트</div>
+  <div class="doc" style="top:540px">위생 법규 문서</div>
+  <div class="doc" style="top:640px">상권 유동인구</div>
+  <div class="doc" style="top:730px">배달앱 리뷰</div>
+
+  <p class="cap" style="position:absolute;left:120px;bottom:40px;margin:0">출처: 공모전 제출본 p18–24 · 멀티 에이전트 시스템 아키텍처 · 구현하지 않은 설계안</p>
+  <div class="pg">18</div>
+</div></section>
+
+<!-- ===================== 04 WORK AUTOMATION ===================== -->
+<section class="frame" id="work" aria-label="현업 AI 업무 자동화 표지"><div class="slide pcov" style="background:linear-gradient(160deg,#F4F7FF 0%,#DFF1FC 45%,#BCDDF3 100%)">
+  <svg aria-hidden="true" viewBox="0 0 1920 1080" preserveAspectRatio="none" style="position:absolute;left:0;top:0;width:1920px;height:1080px">
+    <defs>
+      <linearGradient id="wa-work" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".6" stop-color="#DFF1FC" stop-opacity=".9"/><stop offset="1" stop-color="#9CCBEC" stop-opacity="1"/></linearGradient>
+      <linearGradient id="wb-work" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9CCBEC" stop-opacity=".75"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85"/><stop offset="1" stop-color="#DFF1FC" stop-opacity=".7"/></linearGradient>
+      <linearGradient id="wc-work" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#DFF1FC" stop-opacity=".2"/></linearGradient>
+      <filter id="wf-work" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="10"/></filter>
+      <filter id="wg-work" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    </defs>
+    <path d="M760 0 C 1040 230, 1420 300, 1920 110 L1920 0 Z" fill="url(#wc-work)" filter="url(#wf-work)"/>
+    <path d="M0 560 C 460 420, 860 820, 1920 460 L1920 1080 L0 1080 Z" fill="url(#wa-work)" filter="url(#wf-work)"/>
+    <path d="M0 760 C 560 600, 1060 1010, 1920 700 L1920 1080 L0 1080 Z" fill="url(#wb-work)" filter="url(#wf-work)"/>
+    <path d="M-40 548 C 440 400, 860 806, 1960 446" fill="none" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="3" filter="url(#wg-work)"/>
+    <path d="M-40 752 C 560 590, 1060 1000, 1960 690" fill="none" stroke="#FFFFFF" stroke-opacity=".75" stroke-width="2" filter="url(#wg-work)"/>
+  </svg>
+  <div class="meta"><span><b>TYPE</b>Work Experience · 인턴</span><span><b>PERIOD</b>26.05 – 26.08</span><span><b>ROLE</b>AI 업무 자동화</span><span><b>COMPANY</b>씨드플랜트 · 토스 인슈어런스</span></div>
+  <div style="position:absolute;left:120px;top:190px;width:1000px">
+    <div class="ceb">04 · WORK EXPERIENCE</div>
+    <h2 class="ttl" style="font-size:104px;line-height:1.08">현업 AI<br>업무 자동화</h2>
+    <p class="sub">반복되는 문서 작성 업무를 찾아<br>AI Agent로 초안 작성을 자동화했습니다</p>
+  </div>
+  <div style="position:absolute;left:1120px;top:330px;width:680px;display:flex;flex-direction:column;gap:20px">
+    <div class="glass-c" style="padding:28px 32px"><div style="font-size:17px;font-weight:700;letter-spacing:.08em;color:#475467">씨드플랜트 · 26.05 – 06</div><div style="margin-top:8px;font-size:25px;font-weight:700">콘텐츠 원고 1건 작성</div><div style="margin-top:4px;font-size:47px;font-weight:700">약 1시간 → 30분</div></div>
+    <div class="glass-c" style="padding:28px 32px"><div style="font-size:17px;font-weight:700;letter-spacing:.08em;color:#475467">토스 인슈어런스 · 26.06 – 08</div><div style="margin-top:8px;font-size:25px;font-weight:700">뉴스 큐레이션 아티클 1건 작성</div><div style="margin-top:4px;font-size:47px;font-weight:700">40분 → 10분</div></div>
+    <p style="margin:0;font-size:17px;color:#475467">본인이 휴대폰 타이머로 측정한 대략값 · 측정 건수 기록 없음</p>
+  </div>
+  <div class="pg">19</div>
+</div></section>
+
+<section class="frame" aria-label="현업 AI 업무 자동화 상세"><div class="slide">
+  <style>
+    .wk{padding:36px 40px}
+    .wk .r{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:16px 0;border-top:1px solid var(--border);font-size:21px;line-height:1.55;font-weight:400}
+    .wk .r b{font-size:20px;font-weight:700;color:var(--text);padding-top:1px}
+  </style>
+  <div style="position:absolute;left:120px;top:88px;width:1680px">
+    <div class="eb">04 · WORK EXPERIENCE</div>
+    <h2 class="h1">두 회사에서 반복해 쓰던 콘텐츠 원고와 뉴스 리포트의 초안 작성을<br>AI Agent로 자동화해, 1건당 작성 시간을 줄였습니다.</h2>
+    <p class="lead">두 회사 모두 자동화 업무와 함께 광고 성과 분석, 금융 컨설팅 · 세일즈 업무를 병행했습니다.</p>
+  </div>
+  <div style="position:absolute;left:120px;right:120px;top:380px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start">
+    <div class="card wk">
+      <div class="eb" style="font-size:17px">SEEDPLANT · 마케팅팀</div>
+      <div style="margin-top:10px;font-size:26px;font-weight:700">콘텐츠 원고 초안 자동화</div>
+      <div style="margin-top:18px">
+        <div class="r"><b>문제</b><span>콘텐츠 원고 1건 작성에 약 1시간 소요</span></div>
+        <div class="r"><b>한 일</b><span>원고 작성 AI Agent로 초안을 만들고, 구글 시트 체크리스트로 제작 절차를 표준화</span></div>
+        <div class="r"><b>결과</b><span><b style="font-size:21px;color:var(--blue-ink)">약 1시간 → 30분</b> (원고 1건, 본인 측정)</span></div>
+        <div class="r"><b>병행 업무</b><span>CJ ENM SNS 광고 국가별 성과 분석과 예산 배분 제안</span></div>
+      </div>
+    </div>
+    <div class="card wk">
+      <div class="eb" style="font-size:17px">TOSS INSURANCE · 금융복합사업단</div>
+      <div style="margin-top:10px;font-size:26px;font-weight:700">경제뉴스 리포트 작성 자동화</div>
+      <div style="margin-top:18px">
+        <div class="r"><b>문제</b><span>뉴스 큐레이션 아티클 1건 작성에 약 40분 소요</span></div>
+        <div class="r"><b>한 일</b><span>Gemini로 뉴스 요약 에이전트를 만들어 큐레이션 아티클 초안을 작성</span></div>
+        <div class="r"><b>결과</b><span><b style="font-size:21px;color:var(--blue-ink)">40분 → 10분</b> (아티클 1건, 본인 측정)</span></div>
+        <div class="r"><b>병행 업무</b><span>고객 재무 컨설팅, 금융 세일즈</span></div>
+      </div>
+    </div>
+  </div>
+  <p class="cap" style="position:absolute;left:120px;bottom:40px;margin:0">시간 수치는 본인이 휴대폰 타이머로 대략 측정한 값이며, 측정 건수와 기간 기록은 없습니다. 출처: 마스터 이력서 · 롯데호텔 지원 포트폴리오 · 본인 확인</p>
+  <div class="pg">20</div>
+</div></section>
+
+
+
+
+
+<!-- SUMMARY -->
+<section class="frame" id="summary" aria-label="역량 요약"><div class="slide">
+  <style>
+    .cp{display:flex;flex-direction:column;align-items:center;text-align:center}
+    .cp .ic2{width:148px;height:148px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 30%,#3D5F96,#172B4D 70%);box-shadow:0 18px 40px rgba(23,43,77,.24),inset 0 2px 0 rgba(255,255,255,.18)}
+    .cp .t{margin-top:14px;font-size:23px;line-height:1.5;color:#475467}
+    .cp .hl{display:inline;padding:2px 8px;background:var(--navy);color:#fff;font-size:26px;font-weight:800;line-height:1.75;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+    .cp .k{margin-top:26px;font-size:20px;font-weight:800;letter-spacing:.06em;color:var(--blue-ink)}
+    .cp .nm{margin-top:6px;font-size:34px;font-weight:800;letter-spacing:-.02em;color:var(--text)}
+  </style>
+  <div class="glow" style="left:-300px;top:-300px;width:1000px;height:1000px;background:radial-gradient(closest-side,rgba(76,141,255,.16),rgba(76,141,255,0))"></div>
+  <div class="glow" style="right:-360px;bottom:-420px;width:1100px;height:1100px;background:radial-gradient(closest-side,rgba(76,141,255,.14),rgba(76,141,255,0))"></div>
+  <div style="position:absolute;left:0;right:0;top:110px;text-align:center">
+    <div class="eb">SUMMARY</div>
+    <h2 style="margin:20px 0 0;font-size:50px;line-height:1.4;font-weight:400;letter-spacing:-.025em"><b style="font-weight:800">사용자 문제를 정의</b>하고, <b style="font-weight:800">AI 기능을 설계</b>하며,<br><b style="font-weight:800">서비스 구현까지 이끄는</b> AI 서비스 기획자입니다.</h2>
+  </div>
+  <div style="position:absolute;left:120px;right:120px;top:380px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:60px">
+    <div class="cp">
+      <div class="ic2"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/><path d="M8 10.5h5M10.5 8v5"/></svg></div>
+      <div class="k">01</div>
+      <div class="nm">문제 정의</div>
+      <div class="t">데스크 리서치 · 유저 인터뷰 · 데이터 분석</div>
+      <div style="margin-top:14px"><span class="hl">사용자 문제를 구조화하는 능력</span></div>
+    </div>
+    <div class="cp">
+      <div class="ic2"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 7.7 8 9 4.6-1.3 8-4.5 8-9V6l-8-3z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
+      <div class="k">02</div>
+      <div class="nm">AI 기능 설계</div>
+      <div class="t">RAG · 프롬프트 · 평가 체계 · 검증 규칙</div>
+      <div style="margin-top:14px"><span class="hl">AI 특성을 이해하고 기능을 설계하는 능력</span></div>
+    </div>
+    <div class="cp">
+      <div class="ic2"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c1-5 4-9 9-11l3-3 2 2-3 3c-2 5-6 8-11 9"/><path d="M9 15 6 18"/><path d="M14 8l2 2"/></svg></div>
+      <div class="k">03</div>
+      <div class="nm">프로젝트 리딩</div>
+      <div class="t">PRD · 일정 · 우선순위 · 협업 · QA</div>
+      <div style="margin-top:14px"><span class="hl">기획을 실행으로 연결하는 능력</span></div>
+    </div>
+  </div>
+  <div class="box-navy" style="position:absolute;left:240px;right:240px;top:820px;height:110px;border-radius:14px;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 40px;font-size:30px;font-weight:800;letter-spacing:-.01em">문제 정의부터 AI 기능 설계, 프로젝트 실행까지 주도하겠습니다.</div>
+  <div class="pg">21</div>
+</div></section>
+
+<!-- CLOSING -->
+<section class="frame" id="closing" aria-label="마무리"><div class="slide">
+  <div class="glow" style="left:-300px;top:-320px;width:1000px;height:1000px;background:radial-gradient(closest-side,rgba(76,141,255,.20),rgba(76,141,255,0))"></div>
+  <div class="glow" style="right:-360px;bottom:-420px;width:1100px;height:1100px;background:radial-gradient(closest-side,rgba(76,141,255,.16),rgba(76,141,255,0))"></div>
+  <div class="meta"><span><b>TYPE</b>Portfolio</span><span><b>ROLE</b>AI 서비스 PM</span><span><b>CONTACT</b>yidoa58@gmail.com</span></div>
+  <div class="orb" style="left:600px;top:120px;width:720px;height:720px;opacity:.2"></div>
+  <div style="position:absolute;left:0;right:0;top:300px;text-align:center">
+    <div class="eb">AI SERVICE PM PORTFOLIO</div>
+    <h1 style="position:relative;margin:24px 0 0;font-size:120px;line-height:1.05;font-weight:700;letter-spacing:-.04em">Thank you</h1>
+    <p class="lead" style="margin-top:32px">끝까지 읽어주셔서 감사합니다.</p>
+    <div style="margin-top:40px;display:flex;gap:12px;justify-content:center">
+      <a class="btn" href="mailto:yidoa58@gmail.com" style="background:var(--blue);color:#fff">yidoa58@gmail.com</a>
+      <a class="btn" href="https://github.com/dlehdk58" style="border:1px solid var(--border);background:#fff;color:var(--text)">github.com/dlehdk58</a>
+    </div>
+  </div>
+</div></section>
+
+</main>
+<script>
+{const fit=()=>document.documentElement.style.setProperty('--s',Math.max(.15,Math.min(1,Math.min(innerWidth-32,1600)/1920)));fit();addEventListener('resize',fit);addEventListener('beforeprint',()=>document.documentElement.style.setProperty('--s',1));addEventListener('afterprint',fit);
+var btn=document.getElementById('pdf-btn'),dl=null;
+if(window.claude&&window.claude.use){window.claude.use('downloads').then(function(d){dl=d}).catch(function(){})}
+btn.addEventListener('click',function(e){if(!dl)return;e.preventDefault();fetch('portfolio.pdf').then(function(r){return r.blob()}).then(function(b){return dl.save({filename:'이도아_AI서비스PM_포트폴리오.pdf',data:b})}).catch(function(){btn.textContent='저장 취소됨';setTimeout(function(){btn.textContent='PDF 다운로드'},2500)})});}
+</script>
+</body>
+</html>
